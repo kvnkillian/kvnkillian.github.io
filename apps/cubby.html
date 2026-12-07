@@ -62,6 +62,9 @@
     .back:hover { color: var(--accent); }
     .badge { display: inline-block; font-size: 0.78rem; font-weight: 600; padding: 0.25rem 0.7rem; border-radius: 999px; white-space: nowrap; background: rgba(16, 185, 129, 0.14); color: #34d399; margin: 1rem 0 0.5rem; }
     h1 { font-size: 2rem; line-height: 1.2; margin: 0.5rem 0 1rem; color: #fff; letter-spacing: -0.02em; }
+    .app-title-row { display: flex; align-items: center; gap: 1rem; margin: 0.5rem 0 1rem; }
+    .app-title-row h1 { margin: 0; }
+    .app-icon { width: 96px; height: 96px; border-radius: 22px; flex: none; }
     h2 { font-size: 1.35rem; margin: 2.25rem 0 0.75rem; color: #fff; }
     p, li { color: #d1d5db; }
     .lead { font-size: 1.12rem; color: var(--muted); margin: 0 0 1.5rem; }
@@ -101,7 +104,10 @@
 
     <p><span class="badge">On the App Store</span></p>
     <p class="platforms">iPhone &bull; iPad</p>
-    <h1>Cubby &mdash; Baby Supply Tracker</h1>
+    <div class="app-title-row">
+      <img class="app-icon" src="/icons/cubby.png" alt="Cubby app icon" width="96" height="96">
+      <h1>Cubby &mdash; Baby Supply Tracker</h1>
+    </div>
     <p class="lead">Private by design &mdash; no account, no ads, no tracking. Cubby tracks the supplies you can&rsquo;t afford to run out of &mdash; diapers, wipes, formula, and milk &mdash; learns your household&rsquo;s pace, and warns you before you run out.</p>
 
     <h2>What it does</h2>

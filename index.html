@@ -131,6 +131,9 @@
     .badge-dev { background: rgba(168, 85, 247, 0.14); color: #c084fc; }
     .badge-review { background: rgba(245, 158, 11, 0.14); color: #fbbf24; }
     .card h3 { font-size: 1.3rem; margin: 0 0 0.5rem; letter-spacing: -0.01em; color: var(--purple-dark); }
+    .card-title-row { display: flex; align-items: center; gap: 0.75rem; margin: 0 0 0.5rem; }
+    .card-title-row h3 { margin: 0; }
+    .card-icon { width: 64px; height: 64px; border-radius: 14px; flex: none; }
     .card p { color: var(--ink); font-size: 0.95rem; margin: 0 0 1.1rem; }
     .feature-list { list-style: none; padding: 0; margin: 0 0 1.5rem; display: grid; gap: 0.4rem; font-size: 0.88rem; color: var(--muted); }
     .feature-list li::before { content: "• "; color: var(--purple); font-weight: 700; }
@@ -228,7 +231,10 @@
               <span class="platforms">iPhone &bull; iPad</span>
               <span class="badge badge-live">On the App Store</span>
             </div>
-            <h3>Fold&amp;Roll</h3>
+            <div class="card-title-row">
+              <img class="card-icon" src="/icons/fold-and-roll.png" alt="Fold&Roll app icon" width="64" height="64">
+              <h3>Fold&amp;Roll</h3>
+            </div>
             <p>
               Your pocket DM screen and tabletop RPG companion for 5e. Run in-person or solo encounters completely offline without venue Wi-Fi or heavy browser VTTs.
             </p>
@@ -253,7 +259,10 @@
               <span class="platforms">iPhone &bull; iPad</span>
               <span class="badge badge-live">On the App Store</span>
             </div>
-            <h3>Cubby — Baby Supply Tracker</h3>
+            <div class="card-title-row">
+              <img class="card-icon" src="/icons/cubby.png" alt="Cubby app icon" width="64" height="64">
+              <h3>Cubby — Baby Supply Tracker</h3>
+            </div>
             <p>
               Track diapers, wipes, formula, and nursery essentials at a glance so you never run out at 2 AM. Built offline-first with zero accounts or recurring subscriptions.
             </p>
