@@ -56,6 +56,9 @@
     .back:hover { color: var(--accent); }
     .badge { display: inline-block; font-size: 0.78rem; font-weight: 600; padding: 0.25rem 0.7rem; border-radius: 999px; white-space: nowrap; background: rgba(245, 158, 11, 0.14); color: var(--accent); margin: 1rem 0 0.5rem; }
     h1 { font-size: 2rem; line-height: 1.2; margin: 0.5rem 0 1rem; color: #fff; letter-spacing: -0.02em; }
+    .app-title-row { display: flex; align-items: center; gap: 1rem; margin: 0.5rem 0 1rem; }
+    .app-title-row h1 { margin: 0; }
+    .app-icon { width: 96px; height: 96px; border-radius: 22px; flex: none; }
     h2 { font-size: 1.35rem; margin: 2.25rem 0 0.75rem; color: #fff; }
     p, li { color: #d1d5db; }
     .lead { font-size: 1.12rem; color: var(--muted); margin: 0 0 1.5rem; }
@@ -95,7 +98,10 @@
 
     <p><span class="badge">In App Store Review</span></p>
     <p class="platforms">iPhone &bull; iPad &bull; Apple TV</p>
-    <h1>AnyKey Remote</h1>
+    <div class="app-title-row">
+      <img class="app-icon" src="/icons/anykey.png" alt="AnyKey Remote app icon" width="96" height="96">
+      <h1>AnyKey Remote</h1>
+    </div>
     <p class="lead">A native VNC client built for macOS Screen Sharing. Control your Mac from your iPhone, iPad, or Apple TV — no extra software to install on the Mac, no account to create.</p>
 
     <h2>Built on the Mac's own Screen Sharing</h2>
