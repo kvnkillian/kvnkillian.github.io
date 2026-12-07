@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fold&amp;Roll — Offline 5e DM Screen, Battle Maps &amp; Dice Roller for iPhone &amp; iPad</title>
+  <meta name="description" content="Fold&Roll is a free offline-first 5e tabletop RPG companion for iPhone and iPad: fog-of-war battle maps, dice roller, initiative tracker, GM Toolkit, and solo play. No account, no subscription." />
+  <link rel="canonical" href="https://kvnkillian.github.io/apps/fold-and-roll.html" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://kvnkillian.github.io/apps/fold-and-roll.html" />
+  <meta property="og:title" content="Fold&amp;Roll — Offline 5e DM Screen, Battle Maps &amp; Dice Roller" />
+  <meta property="og:description" content="A free offline-first 5e companion for iPhone and iPad: battle maps, dice, initiative tracking, GM Toolkit, and solo adventures. No account, no subscription." />
+  <meta property="og:image" content="https://kvnkillian.github.io/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Fold&amp;Roll — Offline 5e DM Screen, Battle Maps &amp; Dice Roller" />
+  <meta name="twitter:description" content="A free offline-first 5e companion for iPhone and iPad: battle maps, dice, initiative tracking, GM Toolkit, and solo adventures." />
+  <meta name="twitter:image" content="https://kvnkillian.github.io/og-image.jpg" />
+
+  <!-- SoftwareApplication Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Fold&Roll",
+    "operatingSystem": ["iOS", "iPadOS"],
+    "applicationCategory": "GameApplication",
+    "description": "Offline-first 5e tabletop RPG companion for iPhone and iPad featuring fog-of-war battle maps, dice roller, initiative tracker, GM Toolkit, Mission Briefs, and solo play, with full VoiceOver support.",
+    "url": "https://kvnkillian.github.io/apps/fold-and-roll.html",
+    "downloadUrl": "https://apps.apple.com/us/app/fold-roll/id6822885522",
+    "author": {
+      "@type": "Person",
+      "name": "Kevin Killian"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
+
+  <style>
+    :root { --bg: #0f1115; --fg: #f3f4f6; --muted: #9ca3af; --accent: #f59e0b; --card: #181b22; --border: #2a2f3a; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: var(--bg); color: var(--fg); line-height: 1.65; -webkit-font-smoothing: antialiased; }
+    a { color: inherit; }
+    .container { max-width: 720px; margin: 0 auto; padding: 0 1.25rem; }
+    header { border-bottom: 1px solid var(--border); background: rgba(15, 17, 21, 0.9); backdrop-filter: blur(12px); position: sticky; top: 0; z-index: 20; }
+    .nav-bar { display: flex; align-items: center; justify-content: space-between; min-height: 64px; gap: 1rem; flex-wrap: wrap; }
+    .brand { font-weight: 700; font-size: 1.05rem; text-decoration: none; letter-spacing: -0.01em; color: var(--fg); }
+    .nav-links { display: flex; gap: 1.25rem; font-size: 0.92rem; color: var(--muted); }
+    .nav-links a { text-decoration: none; }
+    .nav-links a:hover { color: var(--fg); }
+    main { padding: 2.5rem 0 4rem; }
+    .back { color: var(--muted); text-decoration: none; font-size: 0.9rem; }
+    .back:hover { color: var(--accent); }
+    .badge { display: inline-block; font-size: 0.78rem; font-weight: 600; padding: 0.25rem 0.7rem; border-radius: 999px; white-space: nowrap; background: rgba(16, 185, 129, 0.14); color: #34d399; margin: 1rem 0 0.5rem; }
+    h1 { font-size: 2rem; line-height: 1.2; margin: 0.5rem 0 1rem; color: #fff; letter-spacing: -0.02em; }
+    h2 { font-size: 1.35rem; margin: 2.25rem 0 0.75rem; color: #fff; }
+    p, li { color: #d1d5db; }
+    .lead { font-size: 1.12rem; color: var(--muted); margin: 0 0 1.5rem; }
+    .platforms { font-size: 0.85rem; color: var(--muted); font-weight: 500; }
+    .feature-list { list-style: none; padding: 0; margin: 0 0 1.5rem; display: grid; gap: 0.5rem; font-size: 0.95rem; }
+    .feature-list li::before { content: "• "; color: var(--accent); font-weight: 700; }
+    .cta-box { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1.5rem; margin: 2.5rem 0; }
+    .cta-box h3 { margin-top: 0; color: #fff; }
+    .btn { display: inline-block; background: var(--accent); color: #111; font-weight: 600; padding: 0.7rem 1.25rem; border-radius: 8px; text-decoration: none; margin-top: 0.5rem; }
+    .btn:hover { opacity: 0.9; }
+    .btn-secondary { display: inline-block; background: transparent; border: 1px solid var(--border); color: var(--fg); font-weight: 600; padding: 0.7rem 1.25rem; border-radius: 8px; text-decoration: none; margin-top: 0.5rem; }
+    .btn-secondary:hover { background: var(--card); }
+    .actions { display: flex; flex-wrap: wrap; gap: 0.65rem; }
+    .link-list { display: grid; gap: 0.75rem; margin: 0 0 1.5rem; }
+    .link-list a { display: block; background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1rem 1.25rem; text-decoration: none; }
+    .link-list a:hover { border-color: var(--accent); }
+    .link-list h3 { font-size: 1rem; margin: 0 0 0.25rem; color: var(--fg); }
+    .link-list p { font-size: 0.88rem; color: var(--muted); margin: 0; }
+    .price-note { font-size: 0.9rem; color: var(--muted); margin-top: 1rem; }
+    footer { border-top: 1px solid var(--border); padding: 2rem 0 3rem; color: var(--muted); font-size: 0.88rem; }
+    .footer-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+    .footer-links { display: flex; gap: 1.25rem; flex-wrap: wrap; }
+    .footer-links a { color: var(--muted); text-decoration: none; }
+    .footer-links a:hover { color: var(--fg); }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav-bar">
+      <a class="brand" href="/">Kevin Killian</a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="/#apps">Apps</a>
+        <a href="/#guides">Guides</a>
+        <a href="https://github.com/Kvnkillian" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <a class="back" href="/">&larr; Back to all apps</a>
+
+    <p><span class="badge">On the App Store — 3.0.0 live</span></p>
+    <p class="platforms">iPhone &bull; iPad</p>
+    <h1>Fold&amp;Roll</h1>
+    <p class="lead">Your pocket DM screen and tabletop RPG companion for 5e. Characters, fog-of-war battle maps, dice, and campaign tools that work completely offline — at the table, on a plane, or at a convention with no Wi-Fi in sight.</p>
+
+    <h2>What it does</h2>
+    <ul class="feature-list">
+      <li><strong>Characters</strong> — living character sheets for 5e, built on SRD 5.1 and 5.2.1.</li>
+      <li><strong>Battle maps</strong> — fog-of-war maps with tokens you place by tapping, no dragging required.</li>
+      <li><strong>Dice roller</strong> — fast rolls with advantage, disadvantage, and multi-die expressions.</li>
+      <li><strong>Initiative tracker</strong> — turn order on every screen, so it never gets lost mid-fight.</li>
+      <li><strong>GM Toolkit</strong> — campaign creation, Mission Briefs, plot beats, and Life Path character histories.</li>
+      <li><strong>Solo play</strong> — “Me, Myself &amp; My Initiative,” a full solo mode with text adventures fought on the real battle map.</li>
+      <li><strong>Full VoiceOver support</strong> — built to be played by everyone at the table.</li>
+    </ul>
+
+    <h2>Free, no account, no subscription</h2>
+    <p>
+      Fold&amp;Roll is free to download with no account and no subscription. Fold&amp;Roll+ is a single one-time unlock of $14.99 for remote-table hosting, player handouts, cross-campaign copy, and the GM Toolkit. An Apple TV version is in App Store review.
+    </p>
+
+    <div class="cta-box">
+      <h3>Get Fold&amp;Roll</h3>
+      <p>Free on the App Store for iPhone and iPad.</p>
+      <div class="actions">
+        <a class="btn" href="https://apps.apple.com/us/app/fold-roll/id6822885522" rel="noopener">Download on the App Store</a>
+        <a class="btn-secondary" href="/privacy/fold-and-roll.html">Privacy Policy</a>
+      </div>
+      <p class="price-note">Free with an optional $14.99 one-time Fold&amp;Roll+ unlock. No subscription.</p>
+    </div>
+
+    <h2>Guides &amp; resources</h2>
+    <div class="link-list">
+      <a href="/guides/solo-5e-combat-tracker.html">
+        <h3>How to Run Solo D&amp;D 5e Encounters on iPhone &amp; iPad</h3>
+        <p>Streamline initiative, positioning, and dice rolls offline without juggling browser tabs.</p>
+      </a>
+      <a href="/guides/offline-ipad-battle-map-app.html">
+        <h3>Offline iPad Battle Map &amp; Digital DM Screen Setup</h3>
+        <p>Why native iPadOS apps beat web VTTs when venue Wi-Fi drops at game night.</p>
+      </a>
+      <a href="/reference/">
+        <h3>5e Reference</h3>
+        <p>Spells, monsters, and magic items from the SRD — searchable, phone-first, free.</p>
+      </a>
+      <a href="/table-notes.html">
+        <h3>Table Notes</h3>
+        <p>Weekly DM resources: initiative tracking, session recaps, and running monsters faster.</p>
+      </a>
+      <a href="https://discord.gg/4XAQzQBccQ" rel="noopener">
+        <h3>Join the Fold&amp;Roll Discord</h3>
+        <p>Launch news first, feature requests, and table stories from the community.</p>
+      </a>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>&copy; 2026 Kevin Killian. Built with clean HTML &amp; hosted on GitHub Pages.</div>
+      <div class="footer-links">
+        <a href="https://github.com/Kvnkillian" rel="noopener">GitHub</a>
+        <a href="https://bsky.app/profile/kvnkillian.bsky.social" rel="noopener">Bluesky</a>
+        <a href="https://discord.gg/4XAQzQBccQ" rel="noopener">Discord</a>
+        <a href="https://buttondown.com/foldandroll" rel="noopener">Newsletter</a>
+        <a href="/reference/">5e Reference</a>
+        <a href="/privacy/fold-and-roll.html">Fold&amp;Roll Privacy</a>
+        <a href="/privacy/anykey-remote.html">AnyKey Privacy</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

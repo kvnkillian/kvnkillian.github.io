@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://kvnkillian.github.io/</loc><lastmod>2026-11-15</lastmod></url>
+<url><loc>https://kvnkillian.github.io/</loc><lastmod>2026-12-06</lastmod></url>
 <url><loc>https://kvnkillian.github.io/dm-guide.html</loc><lastmod>2026-11-15</lastmod></url>
 <url><loc>https://kvnkillian.github.io/player-guide.html</loc><lastmod>2026-11-15</lastmod></url>
 <url><loc>https://kvnkillian.github.io/creator-guide.html</loc><lastmod>2026-11-15</lastmod></url>
@@ -1029,4 +1029,40 @@
 <url><loc>https://kvnkillian.github.io/reference/spells/zone-of-truth.html</loc><lastmod>2026-11-15</lastmod></url>
  <url><loc>https://kvnkillian.github.io/table-notes.html</loc><lastmod>2026-12-02</lastmod></url>
  <url><loc>https://kvnkillian.github.io/initiative-tracking.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url>
+    <loc>https://kvnkillian.github.io/apps/anykey-remote.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://kvnkillian.github.io/apps/fold-and-roll.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://kvnkillian.github.io/apps/canister.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://kvnkillian.github.io/apps/last-call-inn.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://kvnkillian.github.io/guides/solo-5e-combat-tracker.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://kvnkillian.github.io/guides/offline-ipad-battle-map-app.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://kvnkillian.github.io/guides/mac-screen-sharing-iphone.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://kvnkillian.github.io/privacy/anykey-remote.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://kvnkillian.github.io/privacy/fold-and-roll.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
 </urlset>

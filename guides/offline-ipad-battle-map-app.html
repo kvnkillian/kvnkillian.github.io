@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Offline iPad Battle Map &amp; Digital DM Screen Setup (No Subscription) — Fold&amp;Roll</title>
+  <meta name="description" content="How to use an iPad as a fast, offline battle map and digital DM screen at in-person tabletop sessions without relying on venue Wi-Fi or monthly VTT subscriptions." />
+  <link rel="canonical" href="https://kvnkillian.github.io/guides/offline-ipad-battle-map-app.html" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://kvnkillian.github.io/guides/offline-ipad-battle-map-app.html" />
+  <meta property="og:title" content="Offline iPad Battle Map &amp; Digital DM Screen Setup" />
+  <meta property="og:description" content="Run smooth in-person 5e sessions on your iPad without venue Wi-Fi or browser lag." />
+  <meta property="og:image" content="https://kvnkillian.github.io/og-image.jpg" />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Offline iPad Battle Map &amp; Digital DM Screen Setup" />
+  <meta name="twitter:description" content="Run smooth in-person 5e sessions on your iPad without venue Wi-Fi or browser lag." />
+  <meta name="twitter:image" content="https://kvnkillian.github.io/og-image.jpg" />
+
+  <!-- Article Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Offline iPad Battle Map & Digital DM Screen Setup (No Subscription)",
+    "description": "A guide to setting up an iPad for offline battle maps, encounter tracking, and instant dice rolls at in-person tabletop RPG tables.",
+    "author": {
+      "@type": "Person",
+      "name": "Kevin Killian"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Fold&Roll",
+      "url": "https://kvnkillian.github.io/"
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://kvnkillian.github.io/guides/offline-ipad-battle-map-app.html"
+    }
+  }
+  </script>
+
+  <style>
+    :root { --purple: #f59e0b; --purple-dark: #ffffff; --gold: #c9a227; --ink: #d1d5db; --muted: #9ca3af; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: var(--ink); background: #0f1115; line-height: 1.6; margin: 0; }
+    main { max-width: 640px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+    nav a { color: var(--muted); text-decoration: none; font-size: 0.9rem; }
+    nav a:hover { color: var(--purple); }
+    h1 { color: var(--purple-dark); font-size: 2rem; line-height: 1.2; margin: 1rem 0; }
+    h2 { font-size: 1.35rem; margin-top: 2rem; color: var(--purple-dark); }
+    p, li { color: var(--ink); }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 2rem; }
+    table { width: 100%; border-collapse: collapse; margin: 1.5rem 0; background: #181b22; border: 2px solid var(--purple); border-radius: 8px; overflow: hidden; }
+    th, td { text-align: left; padding: 0.75rem 1rem; border-bottom: 1px solid #2a2f3a; font-size: 0.95rem; }
+    th { color: #fff; background: #2a2f3a; }
+    .cta-box { background: #181b22; border: 2px solid var(--purple); border-top: 3px solid var(--gold); border-radius: 12px; padding: 1.5rem; margin: 2.5rem 0; }
+    .cta-box h3 { margin-top: 0; color: var(--purple-dark); }
+    .btn { display: inline-block; background: var(--purple); color: #111; font-weight: 600; padding: 0.7rem 1.25rem; border-radius: 8px; text-decoration: none; margin-top: 0.5rem; }
+    .btn:hover { background: var(--purple-dark); }
+    footer { border-top: 3px solid var(--gold); margin-top: 3rem; padding-top: 1.5rem; font-size: 0.9rem; color: var(--muted); }
+    footer a { color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <nav><a href="/">&larr; Back to Fold&amp;Roll Home</a></nav>
+
+    <article>
+      <header>
+        <h1>Offline iPad Battle Map &amp; Digital DM Screen Setup</h1>
+        <p class="meta">In-Person Tabletop Guide &bull; Zero-Lag iPadOS Setup</p>
+      </header>
+
+      <p>
+        Bringing an iPad to game night at a local game store, convention, or friend's dining table often exposes a common flaw in modern RPG tools: most virtual tabletops are built for desktop browsers with fast Wi-Fi. When venue Wi-Fi drops, your battle map freezes.
+      </p>
+
+      <h2>Native iPad App vs. Browser-Based VTT at the Table</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th>Browser VTT on iPad</th>
+            <th>Native Offline App (Fold&amp;Roll)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Internet Requirement</strong></td>
+            <td>Always online; fails on spotty Wi-Fi</td>
+            <td>100% offline local storage</td>
+          </tr>
+          <tr>
+            <td><strong>Touch &amp; Gestures</strong></td>
+            <td>Designed for mouse hover &amp; right-click</td>
+            <td>Native pinch, drag, and tap controls</td>
+          </tr>
+          <tr>
+            <td><strong>Battery Impact</strong></td>
+            <td>High (WebGL canvas in Safari)</td>
+            <td>Low (native iOS rendering)</td>
+          </tr>
+          <tr>
+            <td><strong>Pricing Model</strong></td>
+            <td>Monthly subscriptions ($5–$15/mo)</td>
+            <td>Free core tools, no subscription</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>3 Tips for Running Encounters on an iPad</h2>
+      <ul>
+        <li><strong>Disable Auto-Lock during sessions:</strong> Set <em>Settings &gt; Display &amp; Brightness &gt; Auto-Lock</em> to 15 minutes or Never so your initiative order and map stay visible between turns.</li>
+        <li><strong>Pre-build rough encounter grids:</strong> Instead of hunting for photorealistic maps for every side room, save 3–4 reusable templates (tavern, forest clearing, dungeon corridor) you can populate with tokens on the fly.</li>
+        <li><strong>Keep accessibility front and center:</strong> Native iOS apps that support VoiceOver and Dynamic Type make shared-table play smoother for visually impaired players and DMs alike.</li>
+      </ul>
+
+      <aside class="cta-box">
+        <h3>Turn Your iPad Into a Fast Tabletop Companion</h3>
+        <p>
+          <strong>Fold&amp;Roll</strong> gives you tactile battle maps, fast dice rolling, and encounter management built natively for iPadOS and iOS—ready whenever and wherever your table meets.
+        </p>
+        <a class="btn" href="https://apps.apple.com/us/app/fold-roll/id6822885522">Get Fold&amp;Roll for iPad &amp; iPhone</a>
+      </aside>
+    </article>
+
+    <footer>
+      <p><a href="/">Fold&amp;Roll</a> &bull; Built for iPhone &amp; iPad &bull; <a href="/guides/solo-5e-combat-tracker.html">Previous Guide: Running Solo 5e Encounters on iOS</a></p>
+    </footer>
+  </main>
+</body>
+</html>

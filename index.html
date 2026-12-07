@@ -1,133 +1,330 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Fold&amp;Roll 2.0 — 5e DM Screen, Battle Maps &amp; Solo Play for iPhone &amp; iPad</title>
-  <meta name="description" content="Fold&Roll 2.0 is the 5e companion for iPhone and iPad: solo adventures, fog-of-war battle maps, sheets, spells and DM tools. Free, no account, no subscription.">
-  <link rel="canonical" href="https://kvnkillian.github.io/">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Fold&amp;Roll 2.0 — 5e DM Screen, Battle Maps &amp; Solo Play for iPhone &amp; iPad">
-  <meta property="og:description" content="Fold&Roll 2.0 is the 5e companion for iPhone and iPad: solo adventures, fog-of-war battle maps, sheets, spells and DM tools. Free, no account, no subscription.">
-  <meta property="og:url" content="https://kvnkillian.github.io/">
-  <meta property="og:image" content="https://kvnkillian.github.io/og-image.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta name="twitter:card" content="summary_large_image">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Primary SEO Meta Tags -->
+  <title>Kevin Killian — Native iOS, Mac &amp; Indie Game Developer</title>
+  <meta name="title" content="Kevin Killian — Native iOS, Mac &amp; Indie Game Developer" />
+  <meta name="description" content="Independent software studio by Kevin Killian building offline-first, privacy-focused iOS, iPadOS, and tvOS apps and indie games—including AnyKey Remote, Fold&amp;Roll, Canister, and Last Call Inn." />
+  <link rel="canonical" href="https://kvnkillian.github.io/" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://kvnkillian.github.io/" />
+  <meta property="og:title" content="Kevin Killian — Native iOS, Mac &amp; Indie Game Developer" />
+  <meta property="og:description" content="Offline-first, zero-subscription iOS, iPadOS, and tvOS apps and indie games: AnyKey Remote, Fold&amp;Roll, Canister, and Last Call Inn." />
+  <meta property="og:image" content="https://kvnkillian.github.io/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://kvnkillian.github.io/" />
+  <meta name="twitter:title" content="Kevin Killian — Native iOS, Mac &amp; Indie Game Developer" />
+  <meta name="twitter:description" content="Offline-first, zero-subscription iOS, iPadOS, and tvOS apps and indie games: AnyKey Remote, Fold&amp;Roll, Canister, and Last Call Inn." />
+  <meta name="twitter:image" content="https://kvnkillian.github.io/og-image.jpg" />
+
+  <!-- Structured Data: Developer Catalog (ItemList + SoftwareApplication) -->
   <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Organization",
-      "name": "Fold&Roll",
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "Apps & Games by Kevin Killian",
+    "description": "Native iOS, iPadOS, tvOS applications and indie games built by Kevin Killian with an offline-first, privacy-focused philosophy.",
+    "url": "https://kvnkillian.github.io/",
+    "author": {
+      "@type": "Person",
+      "name": "Kevin Killian",
       "url": "https://kvnkillian.github.io/",
       "sameAs": [
-        "https://www.threads.com/@foldandrollapp",
-        "https://www.instagram.com/foldandrollapp",
-        "https://www.facebook.com/people/FoldRoll/61595273881174",
-        "https://bsky.app/profile/kvnkillian.bsky.social",
-        "https://x.com/foldandrollapp",
-        "https://www.reddit.com/r/FoldAndRoll/",
-        "https://discord.gg/4XAQzQBccQ",
-        "https://apps.apple.com/us/app/fold-roll/id6822885522"
+        "https://github.com/Kvnkillian",
+        "https://bsky.app/profile/kvnkillian.bsky.social"
       ]
-    }
-  </script>
-  <script type="application/ld+json">
+    },
+    "itemListElement": [
       {
-        "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        "name": "Fold&Roll",
-        "applicationCategory": "GameApplication",
-        "operatingSystem": ["iOS", "iPadOS", "Android"],
-        "url": "https://kvnkillian.github.io/",
-        "downloadUrl": "https://apps.apple.com/us/app/fold-roll/id6822885522",
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD"
-        },
-        "description": "Fold&Roll 2.0 is the 5e companion for iPhone and iPad: solo adventures, fog-of-war battle maps, sheets, spells and DM tools. Free, no account, no subscription."
+        "@type": "ListItem",
+        "position": 1,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "AnyKey Remote",
+          "operatingSystem": "iOS, iPadOS, tvOS",
+          "applicationCategory": "UtilitiesApplication",
+          "description": "Native VNC client for Mac Screen Sharing on iPhone, iPad, and Apple TV with Tailscale and SSH tunnel support, Apple TV display companion mode, Face ID lock, and zero relay servers.",
+          "url": "https://kvnkillian.github.io/apps/anykey-remote.html"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Fold&Roll",
+          "operatingSystem": "iOS, iPadOS",
+          "applicationCategory": "GameApplication",
+          "description": "Offline-first 5e tabletop RPG companion featuring interactive battle maps, dice roller, DM screen tools, and full VoiceOver screen reader accessibility.",
+          "url": "https://kvnkillian.github.io/apps/fold-and-roll.html",
+          "downloadUrl": "https://apps.apple.com/us/app/fold-roll/id6822885522",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          }
+        }
       }
-    </script>
-<style>
-:root { --purple: #5b21b6; --purple-dark: #3b1478; --gold: #c9a227; --ink: #1d1a24; --muted: #5c5666; }
-* { box-sizing: border-box; }
-body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: var(--ink); background: #faf9fc; line-height: 1.6; }
-.wrap { max-width: 640px; margin: 0 auto; padding: 4rem 1.25rem; text-align: center; }
-.die { font-size: 3.5rem; color: var(--purple); line-height: 1; }
-h1 { color: var(--purple-dark); font-size: 2.6rem; margin: .5rem 0 .25rem; }
-.tagline { font-size: 1.15rem; color: var(--ink); margin: 0 0 .5rem; }
-.desc { color: var(--muted); margin: 0 auto 2rem; max-width: 480px; }
-.links { border-top: 3px solid var(--gold); padding-top: 1.5rem; }
-.links a { display: inline-block; margin: 0 .75rem; color: var(--purple); font-weight: 600; text-decoration: none; border: 2px solid var(--purple); border-radius: 8px; padding: .55rem 1.2rem; }
-.links a:hover { background: var(--purple); color: #fff; }
-.newsletter { border-top: 3px solid var(--gold); padding-top: 1.5rem; margin: 0 auto 2rem; max-width: 480px; }
-.newsletter h2 { color: var(--purple-dark); font-size: 1.5rem; margin: 0 0 .5rem; }
-.newsletter .lead { color: var(--muted); margin: 0 auto 1.25rem; }
-.guides { border-top: 3px solid var(--gold); padding-top: 1.5rem; margin: 0 auto 2rem; max-width: 480px; }
-.guides h2 { color: var(--purple-dark); font-size: 1.5rem; margin: 0 0 .5rem; }
-.guides .lead { color: var(--muted); margin: 0 auto 1.25rem; }
-.guides .guide-links a { display: inline-block; margin: .3rem .4rem; color: var(--purple); font-weight: 600; text-decoration: none; border: 2px solid var(--purple); border-radius: 8px; padding: .55rem 1.2rem; }
-.guides .guide-links a:hover { background: var(--purple); color: #fff; }
-.solo { border-top: 3px solid var(--gold); padding-top: 1.5rem; margin: 0 auto 2rem; max-width: 480px; }
-.solo h2 { color: var(--purple-dark); font-size: 1.5rem; margin: 0 0 .5rem; }
-.solo .lead { color: var(--muted); margin: 0 auto 1.25rem; }
-.solo .solo-links a { display: inline-block; margin: .3rem .4rem; color: var(--purple); font-weight: 600; text-decoration: none; border: 2px solid var(--purple); border-radius: 8px; padding: .55rem 1.2rem; }
-.solo .solo-links a:hover { background: var(--purple); color: #fff; }
-.price { color: var(--muted); margin: 0 auto 2rem; max-width: 480px; font-weight: 600; }
-.discord { border-top: 3px solid var(--gold); padding-top: 1.5rem; margin: 0 auto 2rem; max-width: 480px; }
-.discord h2 { color: var(--purple-dark); font-size: 1.5rem; margin: 0 0 .5rem; }
-.discord .lead { color: var(--muted); margin: 0 auto 1.25rem; }
-.discord .discord-links a { display: inline-block; margin: .3rem .4rem; color: var(--purple); font-weight: 600; text-decoration: none; border: 2px solid var(--purple); border-radius: 8px; padding: .55rem 1.2rem; }
-.discord .discord-links a:hover { background: var(--purple); color: #fff; }
-.embeddable-buttondown-form { max-width: 400px; margin: 0 auto; text-align: left; }
-.embeddable-buttondown-form label { display: block; font-weight: 600; margin-bottom: .4rem; }
-.embeddable-buttondown-form input[type="email"] { width: 100%; padding: .6rem .8rem; font-size: 1rem; border: 2px solid var(--purple); border-radius: 8px; margin-bottom: .6rem; font-family: inherit; }
-.embeddable-buttondown-form input[type="submit"] { width: 100%; padding: .6rem 1.2rem; font-size: 1rem; font-weight: 600; color: #fff; background: var(--purple); border: 2px solid var(--purple); border-radius: 8px; cursor: pointer; font-family: inherit; }
-.embeddable-buttondown-form input[type="submit"]:hover { background: var(--purple-dark); border-color: var(--purple-dark); }
-.embeddable-buttondown-form p { font-size: .8rem; color: var(--muted); margin: .6rem 0 0; text-align: center; }
-footer { margin-top: 3rem; color: var(--muted); font-size: .85rem; }
-</style>
+    ]
+  }
+  </script>
+
+  <style>
+    :root { --purple: #f59e0b; --purple-dark: #ffffff; --gold: #c9a227; --ink: #f3f4f6; --muted: #9ca3af; --card-border: #2a2f3a; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #0f1115; color: var(--ink); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+    a { color: inherit; }
+    .container { max-width: 980px; margin: 0 auto; padding: 0 1.25rem; }
+    header { border-bottom: 3px solid var(--gold); background: #181b22; position: sticky; top: 0; z-index: 20; }
+    .nav-bar { display: flex; align-items: center; justify-content: space-between; min-height: 64px; gap: 1rem; flex-wrap: wrap; }
+    .brand { font-weight: 700; font-size: 1.05rem; text-decoration: none; letter-spacing: -0.01em; color: var(--purple-dark); }
+    .nav-links { display: flex; gap: 1.25rem; font-size: 0.92rem; color: var(--muted); }
+    .nav-links a { text-decoration: none; }
+    .nav-links a:hover { color: var(--purple); }
+    .quick-banner { background: #181b22; border: 2px solid var(--purple); border-radius: 10px; padding: 0.7rem 1rem; margin-top: 1.5rem; display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; flex-wrap: wrap; font-size: 0.9rem; }
+    .quick-banner span { color: var(--muted); }
+    .quick-banner strong { color: var(--ink); }
+    .quick-banner a { color: var(--purple); font-weight: 600; text-decoration: none; }
+    .quick-banner a:hover { text-decoration: underline; }
+    .hero { padding: 3.25rem 0 2.5rem; text-align: center; }
+    .hero h1 { font-size: clamp(2rem, 4.5vw, 2.85rem); line-height: 1.15; letter-spacing: -0.025em; margin: 0 0 1rem; color: var(--purple-dark); }
+    .hero p { font-size: 1.12rem; color: var(--muted); max-width: 680px; margin: 0 auto 1.5rem; }
+    .pillars { display: flex; flex-wrap: wrap; gap: 0.6rem; justify-content: center; }
+    .pillar-tag { font-size: 0.82rem; color: var(--purple-dark); background: #181b22; border: 1px solid var(--card-border); padding: 0.35rem 0.75rem; border-radius: 999px; }
+    section { padding: 2rem 0; }
+    .section-header { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 1.25rem; gap: 1rem; flex-wrap: wrap; }
+    .section-header h2 { font-size: 1.4rem; margin: 0; letter-spacing: -0.015em; color: var(--purple-dark); }
+    .section-header p { margin: 0; color: var(--muted); font-size: 0.92rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.25rem; }
+    .card { background: #181b22; border: 1px solid var(--card-border); border-top: 3px solid var(--gold); border-radius: 14px; padding: 1.5rem; display: flex; flex-direction: column; justify-content: space-between; }
+    .card-top { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; margin-bottom: 0.85rem; }
+    .platforms { font-size: 0.8rem; color: var(--muted); font-weight: 500; }
+    .badge { font-size: 0.75rem; font-weight: 600; padding: 0.22rem 0.6rem; border-radius: 999px; white-space: nowrap; }
+    .badge-live { background: rgba(16, 185, 129, 0.14); color: #34d399; }
+    .badge-dev { background: rgba(168, 85, 247, 0.14); color: #c084fc; }
+    .badge-review { background: rgba(245, 158, 11, 0.14); color: #fbbf24; }
+    .card h3 { font-size: 1.3rem; margin: 0 0 0.5rem; letter-spacing: -0.01em; color: var(--purple-dark); }
+    .card p { color: var(--ink); font-size: 0.95rem; margin: 0 0 1.1rem; }
+    .feature-list { list-style: none; padding: 0; margin: 0 0 1.5rem; display: grid; gap: 0.4rem; font-size: 0.88rem; color: var(--muted); }
+    .feature-list li::before { content: "• "; color: var(--purple); font-weight: 700; }
+    .card-actions { display: flex; flex-wrap: wrap; gap: 0.65rem; margin-top: auto; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 0.6rem 1rem; border-radius: 8px; font-size: 0.9rem; font-weight: 600; text-decoration: none; }
+    .btn-primary { background: var(--purple); color: #111; }
+    .btn-primary:hover { background: var(--purple-dark); }
+    .btn-secondary { background: transparent; border: 1px solid var(--card-border); color: var(--ink); }
+    .btn-secondary:hover { background: #2a2f3a; }
+    .guides-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; }
+    .guide-link { display: block; background: #181b22; border: 1px solid var(--card-border); border-radius: 12px; padding: 1.15rem 1.25rem; text-decoration: none; }
+    .guide-link:hover { border-color: var(--purple); }
+    .guide-tag { font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--purple); font-weight: 600; }
+    .guide-link h3 { font-size: 1.02rem; margin: 0.35rem 0; color: var(--ink); }
+    .guide-link p { font-size: 0.87rem; color: var(--muted); margin: 0; }
+    footer { border-top: 3px solid var(--gold); margin-top: 3rem; padding: 2rem 0 3rem; color: var(--muted); font-size: 0.88rem; background: #181b22; }
+    .footer-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+    .footer-links { display: flex; gap: 1.25rem; flex-wrap: wrap; }
+    .footer-links a { color: var(--muted); text-decoration: none; }
+    .footer-links a:hover { color: var(--purple); }
+  </style>
 </head>
 <body>
-<div class="wrap">
-<div class="die">◆</div>
-<h1>Fold&amp;Roll</h1>
-<p class="tagline">Your pocket DM screen.</p>
-<p class="desc">The tabletop RPG companion for iPhone and iPad — battle maps, instant dice, and a full DM screen, at the table or online with Telepathic Bond, in 11 languages. No account. No subscription.</p>
-<p class="price">Free to download. Fold&amp;Roll+ is a $14.99 one-time unlock.</p>
-<div class="solo">
-<h2>New in 2.0: play solo</h2>
-<p class="lead">Me, Myself &amp; My Initiative — a full solo mode. Take a character from your own roster on a text adventure, with every battle fought on the real battle map.</p>
-<p class="solo-links"><a href="solo">Solo mode — Me, Myself &amp; My Initiative</a></p>
-</div>
-<div class="guides">
-<h2>Free guides</h2>
-<p class="lead">Learn the app: the DM Guide, Player Guide, and Creator Guide — free PDFs, updated for 2.0.</p>
-<p class="guide-links"><a href="dm-guide.pdf">DM Guide (PDF)</a><a href="player-guide.pdf">Player Guide (PDF)</a><a href="creator-guide.pdf">Creator Guide (PDF)</a></p>
-<p class="guide-links"><a href="dm-guide.html">Read the DM Guide online</a><a href="player-guide.html">Read the Player Guide online</a><a href="creator-guide.html">Read the Creator Guide online</a></p>
-</div>
-<div class="discord">
-<h2>Join the conversation</h2>
-<p class="lead">The Fold&amp;Roll Discord is open — launch news first, feature requests, and table stories.</p>
-<p class="discord-links"><a href="https://discord.gg/4XAQzQBccQ">Join the Fold&amp;Roll Discord</a></p>
-</div>
-<div class="newsletter">
-<h2>The Fold&amp;Roll newsletter</h2>
-<p class="lead">Launch news and dev updates for the offline RPG companion. No spam, unsubscribe anytime.</p>
-<form action="https://buttondown.com/api/emails/embed-subscribe/foldandroll" method="post" class="embeddable-buttondown-form">
-<label for="bd-email">Enter your email</label>
-<input type="email" name="email" id="bd-email" />
-<input type="submit" value="Subscribe" />
-<p><a href="https://buttondown.com/refer/foldandroll" target="_blank">Powered by Buttondown.</a></p>
-</form>
-</div>
-<div class="links">
-<a href="support.html">Support</a>
-<a href="privacy.html">Privacy Policy</a>
-<a href="reference/">5e SRD Reference</a>
-</div>
-<footer>Built by Kevin Killian — <a href="portfolio.html" style="color:var(--purple)">Portfolio: shipping software with AI agents</a><br>Questions? <a href="mailto:kvnkillian@gmail.com" style="color:var(--purple)">kvnkillian@gmail.com</a></footer>
-</div>
+
+  <header>
+    <div class="container nav-bar">
+      <a class="brand" href="/">Kevin Killian</a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#apps">Apps</a>
+        <a href="#upcoming">In Development</a>
+        <a href="#guides">Guides</a>
+        <a href="https://github.com/Kvnkillian" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Quick-redirect banner for visitors arriving from legacy Fold&Roll links -->
+    <div class="quick-banner">
+      <span>Looking for <strong>Fold&amp;Roll</strong> (5e DM Screen &amp; Battle Maps)?</span>
+      <a href="https://apps.apple.com/us/app/fold-roll/id6822885522" rel="noopener">Download on the App Store &rarr;</a>
+    </div>
+
+    <!-- Hero -->
+    <section class="hero">
+      <h1>Native apps &amp; indie games built to work offline.</h1>
+      <p>
+        I’m Kevin Killian, an independent software developer crafting fast, focused tools for iPhone, iPad, Apple TV, and Mac—without third-party accounts, cloud relay servers, or recurring subscriptions.
+      </p>
+      <div class="pillars">
+        <span class="pillar-tag">Native Swift &amp; Apple Frameworks</span>
+        <span class="pillar-tag">Offline-First &amp; Zero Relay Servers</span>
+        <span class="pillar-tag">VoiceOver Accessible</span>
+        <span class="pillar-tag">No Accounts or Subscriptions</span>
+      </div>
+    </section>
+
+    <!-- Flagship Apps -->
+    <section id="apps">
+      <div class="section-header">
+        <h2>Flagship Apps</h2>
+        <p>Available for iPhone, iPad, and Apple TV</p>
+      </div>
+
+      <div class="grid">
+        <!-- AnyKey Remote -->
+        <article class="card">
+          <div>
+            <div class="card-top">
+              <span class="platforms">iPhone &bull; iPad &bull; Apple TV</span>
+              <span class="badge badge-review">In App Store Review</span>
+            </div>
+            <h3>AnyKey Remote</h3>
+            <p>
+              A native VNC client built specifically for macOS Screen Sharing. Control your Mac from your couch, desk, or across the world with direct peer-to-peer encryption.
+            </p>
+            <ul class="feature-list">
+              <li>Direct connections over LAN, Tailscale, or SSH tunnels</li>
+              <li>Apple TV display companion mode &amp; iPad trackpad gestures</li>
+              <li>Apple Keychain credential storage, Face ID lock &amp; iCloud host sync</li>
+              <li>Wake on LAN — wake a sleeping Mac before connecting</li>
+            </ul>
+          </div>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="/apps/anykey-remote.html">Explore AnyKey Remote</a>
+            <a class="btn btn-secondary" href="/privacy/anykey-remote.html">Privacy</a>
+          </div>
+        </article>
+
+        <!-- Fold&Roll -->
+        <article class="card">
+          <div>
+            <div class="card-top">
+              <span class="platforms">iPhone &bull; iPad</span>
+              <span class="badge badge-live">On the App Store</span>
+            </div>
+            <h3>Fold&amp;Roll</h3>
+            <p>
+              Your pocket DM screen and tabletop RPG companion for 5e. Run in-person or solo encounters completely offline without venue Wi-Fi or heavy browser VTTs.
+            </p>
+            <ul class="feature-list">
+              <li>Interactive battle maps, tokens, and quick terrain sketching</li>
+              <li>Fast dice roller and encounter initiative tracker</li>
+              <li>Full VoiceOver screen reader accessibility across tools</li>
+              <li>Free to download with zero account lock-in</li>
+            </ul>
+          </div>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://apps.apple.com/us/app/fold-roll/id6822885522" rel="noopener">App Store</a>
+            <a class="btn btn-secondary" href="/apps/fold-and-roll.html">Features &amp; Guides</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Upcoming Projects -->
+    <section id="upcoming">
+      <div class="section-header">
+        <h2>In Development</h2>
+        <p>Current projects in active prototyping and testing</p>
+      </div>
+
+      <div class="grid">
+        <!-- Canister -->
+        <article class="card">
+          <div>
+            <div class="card-top">
+              <span class="platforms">iPhone</span>
+              <span class="badge badge-dev">In Development</span>
+            </div>
+            <h3>Canister</h3>
+            <p>
+              An all-in-one, offline-first personal media player for iPhone that brings locally stored movies, podcasts, ebooks, and audiobooks together in one clean library.
+            </p>
+            <ul class="feature-list">
+              <li>Unified playback and progress tracking across video, audio, and EPUBs</li>
+              <li>Built for travel and flights with zero streaming account dependencies</li>
+            </ul>
+          </div>
+          <div class="card-actions">
+            <a class="btn btn-secondary" href="/apps/canister.html">Project Overview</a>
+          </div>
+        </article>
+
+        <!-- Last Call Inn -->
+        <article class="card">
+          <div>
+            <div class="card-top">
+              <span class="platforms">Steam &bull; iOS</span>
+              <span class="badge badge-dev">In Development</span>
+            </div>
+            <h3>Last Call Inn</h3>
+            <p>
+              A top-down pixel-art fantasy tavern roguelike. Manage a bustling roadside inn after dark, serve eccentric adventurers, and survive unpredictable nightly runs.
+            </p>
+            <ul class="feature-list">
+              <li>Hand-crafted 32&times;32 pixel art, top-down</li>
+              <li>Cozy tavern management meets replayable roguelike progression</li>
+            </ul>
+          </div>
+          <div class="card-actions">
+            <a class="btn btn-secondary" href="/apps/last-call-inn.html">Devlog &amp; Details</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Guides & Resources -->
+    <section id="guides">
+      <div class="section-header">
+        <h2>Setup Guides &amp; Workflows</h2>
+        <p>Practical tips for remote Mac setups and offline tabletop play</p>
+      </div>
+
+      <div class="guides-list">
+        <a class="guide-link" href="/guides/solo-5e-combat-tracker.html">
+          <span class="guide-tag">Fold&amp;Roll Guide</span>
+          <h3>How to Run Solo D&amp;D 5e Encounters on iPhone &amp; iPad</h3>
+          <p>Streamline initiative, positioning, and dice rolls offline without juggling browser tabs.</p>
+        </a>
+
+        <a class="guide-link" href="/guides/offline-ipad-battle-map-app.html">
+          <span class="guide-tag">Fold&amp;Roll Guide</span>
+          <h3>Offline iPad Battle Map &amp; Digital DM Screen Setup</h3>
+          <p>Why native iPadOS apps beat web VTTs when venue Wi-Fi drops at game night.</p>
+        </a>
+
+        <a class="guide-link" href="/guides/mac-screen-sharing-iphone.html">
+          <span class="guide-tag">AnyKey Remote Guide</span>
+          <h3>Control Your Mac from iPhone &amp; Apple TV over Tailscale</h3>
+          <p>Configure native macOS Screen Sharing for low-latency remote access without port forwarding.</p>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>&copy; 2026 Kevin Killian. Built with clean HTML &amp; hosted on GitHub Pages.</div>
+      <div class="footer-links">
+        <a href="https://github.com/Kvnkillian" rel="noopener">GitHub</a>
+        <a href="https://bsky.app/profile/kvnkillian.bsky.social" rel="noopener">Bluesky</a>
+        <a href="https://discord.gg/4XAQzQBccQ" rel="noopener">Discord</a>
+        <a href="https://buttondown.com/foldandroll" rel="noopener">Newsletter</a>
+        <a href="/reference/">5e Reference</a>
+        <a href="/privacy/fold-and-roll.html">Fold&amp;Roll Privacy</a>
+        <a href="/privacy/anykey-remote.html">AnyKey Privacy</a>
+      </div>
+    </div>
+  </footer>
+
 </body>
 </html>

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AnyKey Remote — Control Your Mac from iPhone, iPad &amp; Apple TV</title>
+  <meta name="description" content="AnyKey Remote is a native VNC client for Mac Screen Sharing on iPhone, iPad, and Apple TV. Saved connections, Bonjour discovery, and Keychain-stored credentials — no account, no subscription." />
+  <link rel="canonical" href="https://kvnkillian.github.io/apps/anykey-remote.html" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://kvnkillian.github.io/apps/anykey-remote.html" />
+  <meta property="og:title" content="AnyKey Remote — Control Your Mac from iPhone, iPad &amp; Apple TV" />
+  <meta property="og:description" content="A native VNC client built for macOS Screen Sharing. Saved connections, Bonjour discovery, and credentials stored in your Apple Keychain." />
+  <meta property="og:image" content="https://kvnkillian.github.io/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="AnyKey Remote — Control Your Mac from iPhone, iPad &amp; Apple TV" />
+  <meta name="twitter:description" content="A native VNC client built for macOS Screen Sharing. Saved connections, Bonjour discovery, and credentials stored in your Apple Keychain." />
+  <meta name="twitter:image" content="https://kvnkillian.github.io/og-image.jpg" />
+
+  <!-- SoftwareApplication Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "AnyKey Remote",
+    "operatingSystem": ["iOS", "iPadOS", "tvOS"],
+    "applicationCategory": "UtilitiesApplication",
+    "description": "Native VNC client for Mac Screen Sharing on iPhone, iPad, and Apple TV, with saved connections, Bonjour discovery, and Keychain-stored credentials. No account.",
+    "url": "https://kvnkillian.github.io/apps/anykey-remote.html",
+    "author": {
+      "@type": "Person",
+      "name": "Kevin Killian"
+    }
+  }
+  </script>
+
+  <style>
+    :root { --bg: #0f1115; --fg: #f3f4f6; --muted: #9ca3af; --accent: #f59e0b; --card: #181b22; --border: #2a2f3a; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: var(--bg); color: var(--fg); line-height: 1.65; -webkit-font-smoothing: antialiased; }
+    a { color: inherit; }
+    .container { max-width: 720px; margin: 0 auto; padding: 0 1.25rem; }
+    header { border-bottom: 1px solid var(--border); background: rgba(15, 17, 21, 0.9); backdrop-filter: blur(12px); position: sticky; top: 0; z-index: 20; }
+    .nav-bar { display: flex; align-items: center; justify-content: space-between; min-height: 64px; gap: 1rem; flex-wrap: wrap; }
+    .brand { font-weight: 700; font-size: 1.05rem; text-decoration: none; letter-spacing: -0.01em; color: var(--fg); }
+    .nav-links { display: flex; gap: 1.25rem; font-size: 0.92rem; color: var(--muted); }
+    .nav-links a { text-decoration: none; }
+    .nav-links a:hover { color: var(--fg); }
+    main { padding: 2.5rem 0 4rem; }
+    .back { color: var(--muted); text-decoration: none; font-size: 0.9rem; }
+    .back:hover { color: var(--accent); }
+    .badge { display: inline-block; font-size: 0.78rem; font-weight: 600; padding: 0.25rem 0.7rem; border-radius: 999px; white-space: nowrap; background: rgba(245, 158, 11, 0.14); color: var(--accent); margin: 1rem 0 0.5rem; }
+    h1 { font-size: 2rem; line-height: 1.2; margin: 0.5rem 0 1rem; color: #fff; letter-spacing: -0.02em; }
+    h2 { font-size: 1.35rem; margin: 2.25rem 0 0.75rem; color: #fff; }
+    p, li { color: #d1d5db; }
+    .lead { font-size: 1.12rem; color: var(--muted); margin: 0 0 1.5rem; }
+    .platforms { font-size: 0.85rem; color: var(--muted); font-weight: 500; }
+    .feature-list { list-style: none; padding: 0; margin: 0 0 1.5rem; display: grid; gap: 0.5rem; font-size: 0.95rem; }
+    .feature-list li::before { content: "• "; color: var(--accent); font-weight: 700; }
+    .cta-box { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1.5rem; margin: 2.5rem 0; }
+    .cta-box h3 { margin-top: 0; color: #fff; }
+    .btn { display: inline-block; background: var(--accent); color: #111; font-weight: 600; padding: 0.7rem 1.25rem; border-radius: 8px; text-decoration: none; margin-top: 0.5rem; }
+    .btn:hover { opacity: 0.9; }
+    .btn-secondary { display: inline-block; background: transparent; border: 1px solid var(--border); color: var(--fg); font-weight: 600; padding: 0.7rem 1.25rem; border-radius: 8px; text-decoration: none; margin-top: 0.5rem; }
+    .btn-secondary:hover { background: var(--card); }
+    .actions { display: flex; flex-wrap: wrap; gap: 0.65rem; }
+    .price-note { font-size: 0.9rem; color: var(--muted); margin-top: 1rem; }
+    footer { border-top: 1px solid var(--border); padding: 2rem 0 3rem; color: var(--muted); font-size: 0.88rem; }
+    .footer-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+    .footer-links { display: flex; gap: 1.25rem; flex-wrap: wrap; }
+    .footer-links a { color: var(--muted); text-decoration: none; }
+    .footer-links a:hover { color: var(--fg); }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav-bar">
+      <a class="brand" href="/">Kevin Killian</a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="/#apps">Apps</a>
+        <a href="/#guides">Guides</a>
+        <a href="https://github.com/Kvnkillian" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <a class="back" href="/">&larr; Back to all apps</a>
+
+    <p><span class="badge">In App Store Review</span></p>
+    <p class="platforms">iPhone &bull; iPad &bull; Apple TV</p>
+    <h1>AnyKey Remote</h1>
+    <p class="lead">A native VNC client built for macOS Screen Sharing. Control your Mac from your iPhone, iPad, or Apple TV — no extra software to install on the Mac, no account to create.</p>
+
+    <h2>Built on the Mac's own Screen Sharing</h2>
+    <p>
+      AnyKey Remote speaks the VNC protocol your Mac already understands. Turn on Screen Sharing in System Settings and connect — there is nothing to install on the Mac, and you sign in with your Mac account, the way Apple intended.
+    </p>
+
+    <h2>What it does</h2>
+    <ul class="feature-list">
+      <li><strong>Saved connections</strong> — your Macs are one tap away, every time.</li>
+      <li><strong>Bonjour discovery</strong> — Macs on your network show up automatically.</li>
+      <li><strong>Keychain-stored credentials</strong> — your Mac password lives in your Apple Keychain, on your device, nowhere else.</li>
+      <li><strong>Connect over Tailscale</strong> — the app recognizes your Mac's Tailscale address or MagicDNS name and adapts session quality for the link.</li>
+      <li><strong>SSH tunnels</strong> — ride through Remote Login on the Mac so Screen Sharing never faces the open internet. Password or private-key auth, with the Mac's host key pinned on first use.</li>
+      <li><strong>AnyKey Link</strong> — a built-in alternative to Tailscale that reaches your Mac through a paired code, no Tailscale account needed.</li>
+      <li><strong>Face ID lock</strong> — an optional Require Face ID setting locks the app behind your device authentication.</li>
+      <li><strong>iCloud host sync</strong> — your saved Macs appear on all your devices. Passwords stay in Keychain on each device and never sync.</li>
+      <li><strong>No account</strong> — nothing to sign up for, no profile, no cloud service in the middle.</li>
+      <li><strong>Keyboard and trackpad friendly</strong> — a full keyboard on iPhone and iPad, with trackpad gestures on iPad and a companion display mode on Apple TV.</li>
+    </ul>
+
+    <div class="cta-box">
+      <h3>Coming to the App Store</h3>
+      <p>
+        AnyKey Remote is currently in App Store review. Once it clears review, the download link will appear here.
+      </p>
+      <div class="actions">
+        <a class="btn" href="/guides/mac-screen-sharing-iphone.html">Set up Screen Sharing &rarr;</a>
+        <a class="btn-secondary" href="/privacy/anykey-remote.html">Privacy Policy</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>&copy; 2026 Kevin Killian. Built with clean HTML &amp; hosted on GitHub Pages.</div>
+      <div class="footer-links">
+        <a href="https://github.com/Kvnkillian" rel="noopener">GitHub</a>
+        <a href="https://bsky.app/profile/kvnkillian.bsky.social" rel="noopener">Bluesky</a>
+        <a href="https://discord.gg/4XAQzQBccQ" rel="noopener">Discord</a>
+        <a href="https://buttondown.com/foldandroll" rel="noopener">Newsletter</a>
+        <a href="/reference/">5e Reference</a>
+        <a href="/privacy/fold-and-roll.html">Fold&amp;Roll Privacy</a>
+        <a href="/privacy/anykey-remote.html">AnyKey Privacy</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

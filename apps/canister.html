@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Canister — Local-Files-First Media Player for iPhone</title>
+  <meta name="description" content="Canister is a local-files-first media player for iPhone, in development. A dual AVPlayer + FFmpeg engine plays local video and audio formats AVPlayer can't handle — including MKV. No account, no subscription." />
+  <link rel="canonical" href="https://kvnkillian.github.io/apps/canister.html" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://kvnkillian.github.io/apps/canister.html" />
+  <meta property="og:title" content="Canister — Local-Files-First Media Player for iPhone" />
+  <meta property="og:description" content="A local-files-first media player for iPhone, in development. Plays the video and audio formats AVPlayer can't handle — including MKV — with no account and no subscription." />
+  <meta property="og:image" content="https://kvnkillian.github.io/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Canister — Local-Files-First Media Player for iPhone" />
+  <meta name="twitter:description" content="A local-files-first media player for iPhone, in development. Plays the video and audio formats AVPlayer can't handle — including MKV." />
+  <meta name="twitter:image" content="https://kvnkillian.github.io/og-image.jpg" />
+
+  <!-- SoftwareApplication Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Canister",
+    "operatingSystem": ["iOS"],
+    "applicationCategory": "MultimediaApplication",
+    "description": "Local-files-first media player for iPhone. A dual AVPlayer + FFmpeg engine plays local video and audio formats AVPlayer does not handle natively, including MKV. No account, no subscription.",
+    "url": "https://kvnkillian.github.io/apps/canister.html",
+    "author": {
+      "@type": "Person",
+      "name": "Kevin Killian"
+    }
+  }
+  </script>
+
+  <style>
+    :root { --bg: #0f1115; --fg: #f3f4f6; --muted: #9ca3af; --accent: #f59e0b; --card: #181b22; --border: #2a2f3a; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: var(--bg); color: var(--fg); line-height: 1.65; -webkit-font-smoothing: antialiased; }
+    a { color: inherit; }
+    .container { max-width: 720px; margin: 0 auto; padding: 0 1.25rem; }
+    header { border-bottom: 1px solid var(--border); background: rgba(15, 17, 21, 0.9); backdrop-filter: blur(12px); position: sticky; top: 0; z-index: 20; }
+    .nav-bar { display: flex; align-items: center; justify-content: space-between; min-height: 64px; gap: 1rem; flex-wrap: wrap; }
+    .brand { font-weight: 700; font-size: 1.05rem; text-decoration: none; letter-spacing: -0.01em; color: var(--fg); }
+    .nav-links { display: flex; gap: 1.25rem; font-size: 0.92rem; color: var(--muted); }
+    .nav-links a { text-decoration: none; }
+    .nav-links a:hover { color: var(--fg); }
+    main { padding: 2.5rem 0 4rem; }
+    .back { color: var(--muted); text-decoration: none; font-size: 0.9rem; }
+    .back:hover { color: var(--accent); }
+    .badge { display: inline-block; font-size: 0.78rem; font-weight: 600; padding: 0.25rem 0.7rem; border-radius: 999px; white-space: nowrap; background: rgba(168, 85, 247, 0.14); color: #c084fc; margin: 1rem 0 0.5rem; }
+    h1 { font-size: 2rem; line-height: 1.2; margin: 0.5rem 0 1rem; color: #fff; letter-spacing: -0.02em; }
+    h2 { font-size: 1.35rem; margin: 2.25rem 0 0.75rem; color: #fff; }
+    p, li { color: #d1d5db; }
+    .lead { font-size: 1.12rem; color: var(--muted); margin: 0 0 1.5rem; }
+    .platforms { font-size: 0.85rem; color: var(--muted); font-weight: 500; }
+    .feature-list { list-style: none; padding: 0; margin: 0 0 1.5rem; display: grid; gap: 0.5rem; font-size: 0.95rem; }
+    .feature-list li::before { content: "• "; color: var(--accent); font-weight: 700; }
+    .cta-box { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1.5rem; margin: 2.5rem 0; }
+    .cta-box h3 { margin-top: 0; color: #fff; }
+    footer { border-top: 1px solid var(--border); padding: 2rem 0 3rem; color: var(--muted); font-size: 0.88rem; }
+    .footer-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+    .footer-links { display: flex; gap: 1.25rem; flex-wrap: wrap; }
+    .footer-links a { color: var(--muted); text-decoration: none; }
+    .footer-links a:hover { color: var(--fg); }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav-bar">
+      <a class="brand" href="/">Kevin Killian</a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="/#apps">Apps</a>
+        <a href="/#guides">Guides</a>
+        <a href="https://github.com/Kvnkillian" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <a class="back" href="/">&larr; Back to all apps</a>
+
+    <p><span class="badge">In Development</span></p>
+    <p class="platforms">iPhone</p>
+    <h1>Canister</h1>
+    <p class="lead">A local-files-first media player for iPhone. Your files stay yours, on your phone — and the formats Apple's player can't handle play anyway.</p>
+
+    <h2>The problem it solves</h2>
+    <p>
+      AVPlayer is a fine engine until you hand it a file it doesn't understand. MKV and other common formats simply won't play, and the usual fix is uploading your files to somebody else's cloud first. Canister skips both problems: it plays your local files, in the formats they're already in.
+    </p>
+
+    <h2>What it does</h2>
+    <ul class="feature-list">
+      <li><strong>Dual engine</strong> — AVPlayer and FFmpeg working together, so playback falls back to the engine that understands your file.</li>
+      <li><strong>Formats AVPlayer can't handle</strong> — including MKV, decoded on-device through a full decode pipeline.</li>
+      <li><strong>Local files first</strong> — open files from your phone; nothing is uploaded anywhere.</li>
+      <li><strong>File-type associations</strong> — Canister opens when you tap a supported file.</li>
+      <li><strong>No account</strong> — nothing to sign up for; your library stays on your device.</li>
+    </ul>
+
+    <div class="cta-box">
+      <h3>Not on the App Store yet</h3>
+      <p>
+        Canister is in active development. No release date yet — this page will be updated as the app takes shape.
+      </p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>&copy; 2026 Kevin Killian. Built with clean HTML &amp; hosted on GitHub Pages.</div>
+      <div class="footer-links">
+        <a href="https://github.com/Kvnkillian" rel="noopener">GitHub</a>
+        <a href="https://bsky.app/profile/kvnkillian.bsky.social" rel="noopener">Bluesky</a>
+        <a href="https://discord.gg/4XAQzQBccQ" rel="noopener">Discord</a>
+        <a href="https://buttondown.com/foldandroll" rel="noopener">Newsletter</a>
+        <a href="/reference/">5e Reference</a>
+        <a href="/privacy/fold-and-roll.html">Fold&amp;Roll Privacy</a>
+        <a href="/privacy/anykey-remote.html">AnyKey Privacy</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
