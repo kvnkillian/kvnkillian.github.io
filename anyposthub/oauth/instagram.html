@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Return to AnyPost Hub</title>
+</head>
+<body>
+<p>Returning to AnyPost Hub&hellip;</p>
+<p><a id="return-link" href="anyposthub://oauth/instagram">Return to AnyPost Hub</a></p>
+<script>
+(function () {
+  var target = "anyposthub://oauth/instagram" + window.location.search + window.location.hash;
+  document.getElementById("return-link").href = target;
+  window.location.replace(target);
+})();
+</script>
+</body>
+</html>
