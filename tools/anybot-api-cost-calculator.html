@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI API Cost Calculator — API Key vs Subscription | Pocket Forge Labs</title>
+  <meta name="description" content="Free calculator comparing monthly AI API costs (Muse, Gemini, Grok) against Google AI Pro, X Premium, and chat subscriptions at your usage level. Runs entirely in your browser." />
+  <link rel="canonical" href="https://pocketforgelabs.app/tools/anybot-api-cost-calculator.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://pocketforgelabs.app/tools/anybot-api-cost-calculator.html" />
+  <meta property="og:title" content="AI API Cost Calculator — API Key vs Subscription" />
+  <meta property="og:description" content="Free calculator comparing monthly AI API costs (Muse, Gemini, Grok) against Google AI Pro, X Premium, and chat subscriptions at your usage level. Runs entirely in your browser." />
+  <meta property="og:image" content="https://pocketforgelabs.app/og-pocket-forge-labs.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="AI API Cost Calculator — API Key vs Subscription" />
+  <meta name="twitter:description" content="Free calculator comparing monthly AI API costs (Muse, Gemini, Grok) against Google AI Pro, X Premium, and chat subscriptions at your usage level. Runs entirely in your browser." />
+  <meta name="twitter:image" content="https://pocketforgelabs.app/og-pocket-forge-labs.jpg" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "AI API Cost Calculator", "url": "https://pocketforgelabs.app/tools/anybot-api-cost-calculator.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "description": "Free calculator comparing monthly AI API costs (Muse, Gemini, Grok) against Google AI Pro, X Premium, and chat subscriptions at your usage level. Runs entirely in your browser.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Organization", "name": "Pocket Forge Labs", "url": "https://pocketforgelabs.app/"}}</script>
+  <style>
+    :root { --bg: #0f1115; --fg: #f3f4f6; --muted: #b6bcc7; --accent: #f59e0b; --card: #181b22; --border: #2a2f3a; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: var(--bg); color: var(--fg); line-height: 1.65; -webkit-font-smoothing: antialiased; }
+    a { color: var(--accent); }
+    a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+    .container { max-width: 720px; margin: 0 auto; padding: 0 1.25rem; }
+    header { border-bottom: 1px solid var(--border); background: rgba(15,17,21,.9); position: sticky; top: 0; z-index: 20; }
+    .nav-bar { display: flex; align-items: center; justify-content: space-between; min-height: 64px; gap: 1rem; flex-wrap: wrap; }
+    .brand { font-weight: 700; font-size: 1.05rem; text-decoration: none; color: var(--fg); }
+    .nav-links { display: flex; gap: 1.25rem; font-size: .92rem; }
+    .nav-links a { color: var(--muted); text-decoration: none; }
+    .nav-links a:hover { color: var(--fg); }
+    main { padding: 2.5rem 0 4rem; }
+    .back { color: var(--muted); text-decoration: none; font-size: .9rem; }
+    h1 { font-size: 2rem; line-height: 1.2; margin: .5rem 0 1rem; color: #fff; letter-spacing: -.02em; }
+    h2 { font-size: 1.35rem; margin: 2.25rem 0 .75rem; color: #fff; }
+    p, li { color: #d1d5db; }
+    .lead { font-size: 1.12rem; color: var(--muted); }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1.5rem; margin: 1.5rem 0; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(200px,1fr)); gap: 1rem; }
+    label { display: block; font-weight: 600; margin-bottom: .35rem; color: #fff; }
+    .hint { font-size: .88rem; color: var(--muted); margin-top: .25rem; }
+    input, textarea, select { width: 100%; background: #0f1115; color: var(--fg); border: 1px solid #4b5563; border-radius: 8px; padding: .65rem .75rem; font: inherit; }
+    textarea { min-height: 9rem; resize: vertical; }
+    .btn { display: inline-block; background: var(--accent); color: #111; font-weight: 700; padding: .7rem 1.25rem; border-radius: 8px; text-decoration: none; border: 0; cursor: pointer; font: inherit; }
+    .btn-secondary { display: inline-block; background: transparent; border: 1px solid var(--border); color: var(--fg); font-weight: 600; padding: .7rem 1.25rem; border-radius: 8px; text-decoration: none; cursor: pointer; font: inherit; }
+    .presets { display: flex; flex-wrap: wrap; gap: .5rem; margin: .75rem 0 1.25rem; }
+    .presets button { background: transparent; border: 1px solid var(--border); color: var(--fg); border-radius: 999px; padding: .45rem 1rem; cursor: pointer; font: inherit; }
+    .presets button[aria-pressed="true"] { background: var(--accent); color: #111; font-weight: 700; border-color: var(--accent); }
+    table { width: 100%; border-collapse: collapse; margin: 1rem 0; }
+    caption { text-align: left; font-weight: 700; color: #fff; padding-bottom: .5rem; }
+    th, td { text-align: left; padding: .6rem .5rem; border-bottom: 1px solid var(--border); color: #d1d5db; }
+    th { color: #fff; }
+    .num { text-align: right; font-variant-numeric: tabular-nums; }
+    .big { font-size: 1.6rem; font-weight: 800; color: #fff; }
+    .privacy-note { border-left: 4px solid var(--accent); padding: .25rem 0 .25rem 1rem; color: var(--muted); }
+    footer { border-top: 1px solid var(--border); padding: 2rem 0 3rem; color: var(--muted); font-size: .88rem; }
+    .footer-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
+    .footer-links { display: flex; gap: 1.25rem; flex-wrap: wrap; }
+    .footer-links a { color: var(--muted); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <header><div class="container nav-bar">
+    <a class="brand" href="/"><img src="/icons/pocket-forge-labs.png" alt="" width="30" height="30" style="vertical-align:-8px;margin-right:9px;border-radius:7px" />Pocket Forge Labs</a>
+    <nav class="nav-links" aria-label="Primary Navigation"><a href="/#apps">Apps</a><a href="/tools/">Free Tools</a><a href="/#guides">Guides</a><a href="https://github.com/Kvnkillian" rel="noopener">GitHub</a></nav>
+  </div></header>
+  <main class="container">
+    <a class="back" href="/tools/">&larr; All free tools</a>
+
+    <h1>AI API Cost Calculator</h1>
+    <p class="lead">What does chatting with an AI actually cost on an API key &mdash; and when is a subscription cheaper? Set your usage and compare monthly costs across models.</p>
+    <p class="privacy-note">Private by design: every calculation runs in your browser. Nothing you type is uploaded, sent, or stored.</p>
+    <div class="card">
+      <div class="presets" role="group" aria-label="Usage presets">
+        <button type="button" data-preset="20" aria-pressed="false">Light &mdash; 20/day</button>
+        <button type="button" data-preset="100" aria-pressed="true">Moderate &mdash; 100/day</button>
+        <button type="button" data-preset="400" aria-pressed="false">Heavy &mdash; 400/day</button>
+      </div>
+      <div class="grid">
+        <div><label for="msgs">Messages per day</label><input id="msgs" type="number" min="0" step="1" value="100" inputmode="numeric"></div>
+        <div><label for="tin">Average input tokens per message</label><input id="tin" type="number" min="0" step="50" value="2000" inputmode="numeric"><p class="hint">Your message plus conversation history sent with it.</p></div>
+        <div><label for="tout">Average output tokens per message</label><input id="tout" type="number" min="0" step="50" value="500" inputmode="numeric"><p class="hint">Roughly 750 words per 1,000 tokens.</p></div>
+      </div>
+    </div>
+    <section class="card" aria-live="polite" aria-atomic="true">
+      <h2 style="margin-top:0">Estimated monthly cost</h2>
+      <div id="results"></div>
+    </section>
+    <h2>How this works</h2>
+    <p>Monthly cost = messages/day &times; 30 &times; (input tokens &times; input price + output tokens &times; output price), with prices per million tokens. Subscriptions compared: Google AI Pro $19.99/month, X Premium $30/month, and typical $20/month chat subscriptions. Subscriptions bundle extras (storage, bundled apps, image and video generation) that a raw API key doesn&rsquo;t &mdash; the comparison here is chat cost only.</p>
+    <p>Prices checked December 2026 and can change. Verify before relying on them: <a href="https://ai.google.dev/pricing" rel="noopener">Google Gemini pricing</a>, <a href="https://docs.x.ai/docs/models" rel="noopener">xAI Grok pricing</a>. Free tiers, where offered, aren&rsquo;t included.</p>
+    <div class="card"><h2 style="margin-top:0">Bring your own keys</h2>
+    <p><a href="/apps/anybot-hub.html">AnyBot Hub</a> lets you chat with Muse, Gemini, Grok, and other models using your own API keys &mdash; you pay the provider directly, per token, with no subscription in the middle.</p>
+    <p><a class="btn" href="/apps/anybot-hub.html">About AnyBot Hub</a></p></div>
+    <script>
+    (function(){
+      var models=[["Muse Ember 1.1",0.07,0.35],["Gemini 2.5 Flash-Lite",0.10,0.40],["Grok 4.1 Fast",0.20,0.50],["Gemini 3.8 Flash",0.75,3.75],["Grok 4.3",1.25,2.50],["Muse Spark 1.3",1.25,4.25],["Muse Wonder",4,20],["Gemini 4 Carbon",4,20]];
+      var subs=[["Google AI Pro",19.99],["Typical chat subscription",20],["X Premium",30]];
+      function money(n){return "$"+(n<0.01&&n>0?n.toFixed(4):n.toFixed(2));}
+      function calc(){
+        var m=Math.max(0,parseFloat(document.getElementById("msgs").value)||0);
+        var tin=Math.max(0,parseFloat(document.getElementById("tin").value)||0);
+        var tout=Math.max(0,parseFloat(document.getElementById("tout").value)||0);
+        var rows=models.map(function(x){return {name:x[0],pin:x[1],pout:x[2],cost:m*30*(tin*x[1]+tout*x[2])/1e6};}).sort(function(a,b){return a.cost-b.cost;});
+        var html="<table><caption>Monthly API cost by model, cheapest first</caption><thead><tr><th scope=\"col\">Model</th><th scope=\"col\" class=\"num\">Input $/1M</th><th scope=\"col\" class=\"num\">Output $/1M</th><th scope=\"col\" class=\"num\">Per month</th></tr></thead><tbody>";
+        rows.forEach(function(r){html+="<tr><td>"+r.name+"</td><td class=\"num\">"+money(r.pin)+"</td><td class=\"num\">"+money(r.pout)+"</td><td class=\"num\"><strong>"+money(r.cost)+"</strong></td></tr>";});
+        html+="</tbody></table>";
+        var cheapest=rows[0],priciest=rows[rows.length-1];
+        html+="<p>At this usage, the cheapest model (<strong>"+cheapest.name+"</strong>) costs about <strong>"+money(cheapest.cost)+"/month</strong> &mdash; ";
+        html+=cheapest.cost<19.99?"well under every subscription below. An API key wins for chat at this level.":"more than a subscription. A subscription likely wins at this level, at least for its bundled model.";
+        html+="</p><table><caption>Subscriptions for comparison</caption><thead><tr><th scope=\"col\">Plan</th><th scope=\"col\" class=\"num\">Per month</th><th scope=\"col\">Versus cheapest API model</th></tr></thead><tbody>";
+        subs.forEach(function(s){html+="<tr><td>"+s[0]+"</td><td class=\"num\">"+money(s[1])+"</td><td>"+(cheapest.cost<s[1]?"API is "+money(s[1]-cheapest.cost)+" cheaper":"Subscription is "+money(cheapest.cost-s[1])+" cheaper")+"</td></tr>";});
+        html+="</tbody></table><p>Flagship models are the exception: <strong>"+priciest.name+"</strong> would run about <strong>"+money(priciest.cost)+"/month</strong> at this usage, where a subscription that includes a flagship model can pay for itself.</p>";
+        document.getElementById("results").innerHTML=html;
+      }
+      ["msgs","tin","tout"].forEach(function(id){document.getElementById(id).addEventListener("input",function(){document.querySelectorAll("[data-preset]").forEach(function(b){b.setAttribute("aria-pressed","false");});calc();});});
+      document.querySelectorAll("[data-preset]").forEach(function(b){b.addEventListener("click",function(){document.getElementById("msgs").value=b.getAttribute("data-preset");document.querySelectorAll("[data-preset]").forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false");});calc();});});
+      calc();
+    })();
+    </script>
+
+  </main>
+  <footer><div class="container footer-inner">
+    <div>&copy; 2026 Pocket Forge Labs. Built with clean HTML &amp; hosted on GitHub Pages.</div>
+    <div class="footer-links"><a href="/tools/">Free Tools</a><a href="https://github.com/Kvnkillian" rel="noopener">GitHub</a><a href="https://bsky.app/profile/pocketforgelabs.bsky.social" rel="noopener">Bluesky</a><a href="/reference/">5e Reference</a></div>
+  </div></footer>
+</body>
+</html>

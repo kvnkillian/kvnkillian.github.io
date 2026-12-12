@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Social Post Character Counter — Bluesky, X, Threads &amp; More | Pocket Forge Labs</title>
+  <meta name="description" content="Free character counter for Bluesky (300), X (280), Threads (500), Mastodon, Instagram, LinkedIn, and Facebook, with hashtag, mention, word count, and reading time. Runs entirely in your browser." />
+  <link rel="canonical" href="https://pocketforgelabs.app/tools/anypost-character-counter.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://pocketforgelabs.app/tools/anypost-character-counter.html" />
+  <meta property="og:title" content="Social Post Character Counter — Bluesky, X, Threads &amp; More" />
+  <meta property="og:description" content="Free character counter for Bluesky (300), X (280), Threads (500), Mastodon, Instagram, LinkedIn, and Facebook, with hashtag, mention, word count, and reading time. Runs entirely in your browser." />
+  <meta property="og:image" content="https://pocketforgelabs.app/og-pocket-forge-labs.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Social Post Character Counter — Bluesky, X, Threads &amp; More" />
+  <meta name="twitter:description" content="Free character counter for Bluesky (300), X (280), Threads (500), Mastodon, Instagram, LinkedIn, and Facebook, with hashtag, mention, word count, and reading time. Runs entirely in your browser." />
+  <meta name="twitter:image" content="https://pocketforgelabs.app/og-pocket-forge-labs.jpg" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Social Post Character Counter", "url": "https://pocketforgelabs.app/tools/anypost-character-counter.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "description": "Free character counter for Bluesky (300), X (280), Threads (500), Mastodon, Instagram, LinkedIn, and Facebook, with hashtag, mention, word count, and reading time. Runs entirely in your browser.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Organization", "name": "Pocket Forge Labs", "url": "https://pocketforgelabs.app/"}}</script>
+  <style>
+    :root { --bg: #0f1115; --fg: #f3f4f6; --muted: #b6bcc7; --accent: #f59e0b; --card: #181b22; --border: #2a2f3a; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: var(--bg); color: var(--fg); line-height: 1.65; -webkit-font-smoothing: antialiased; }
+    a { color: var(--accent); }
+    a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+    .container { max-width: 720px; margin: 0 auto; padding: 0 1.25rem; }
+    header { border-bottom: 1px solid var(--border); background: rgba(15,17,21,.9); position: sticky; top: 0; z-index: 20; }
+    .nav-bar { display: flex; align-items: center; justify-content: space-between; min-height: 64px; gap: 1rem; flex-wrap: wrap; }
+    .brand { font-weight: 700; font-size: 1.05rem; text-decoration: none; color: var(--fg); }
+    .nav-links { display: flex; gap: 1.25rem; font-size: .92rem; }
+    .nav-links a { color: var(--muted); text-decoration: none; }
+    .nav-links a:hover { color: var(--fg); }
+    main { padding: 2.5rem 0 4rem; }
+    .back { color: var(--muted); text-decoration: none; font-size: .9rem; }
+    h1 { font-size: 2rem; line-height: 1.2; margin: .5rem 0 1rem; color: #fff; letter-spacing: -.02em; }
+    h2 { font-size: 1.35rem; margin: 2.25rem 0 .75rem; color: #fff; }
+    p, li { color: #d1d5db; }
+    .lead { font-size: 1.12rem; color: var(--muted); }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1.5rem; margin: 1.5rem 0; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(200px,1fr)); gap: 1rem; }
+    label { display: block; font-weight: 600; margin-bottom: .35rem; color: #fff; }
+    .hint { font-size: .88rem; color: var(--muted); margin-top: .25rem; }
+    input, textarea, select { width: 100%; background: #0f1115; color: var(--fg); border: 1px solid #4b5563; border-radius: 8px; padding: .65rem .75rem; font: inherit; }
+    textarea { min-height: 9rem; resize: vertical; }
+    .btn { display: inline-block; background: var(--accent); color: #111; font-weight: 700; padding: .7rem 1.25rem; border-radius: 8px; text-decoration: none; border: 0; cursor: pointer; font: inherit; }
+    .btn-secondary { display: inline-block; background: transparent; border: 1px solid var(--border); color: var(--fg); font-weight: 600; padding: .7rem 1.25rem; border-radius: 8px; text-decoration: none; cursor: pointer; font: inherit; }
+    .presets { display: flex; flex-wrap: wrap; gap: .5rem; margin: .75rem 0 1.25rem; }
+    .presets button { background: transparent; border: 1px solid var(--border); color: var(--fg); border-radius: 999px; padding: .45rem 1rem; cursor: pointer; font: inherit; }
+    .presets button[aria-pressed="true"] { background: var(--accent); color: #111; font-weight: 700; border-color: var(--accent); }
+    table { width: 100%; border-collapse: collapse; margin: 1rem 0; }
+    caption { text-align: left; font-weight: 700; color: #fff; padding-bottom: .5rem; }
+    th, td { text-align: left; padding: .6rem .5rem; border-bottom: 1px solid var(--border); color: #d1d5db; }
+    th { color: #fff; }
+    .num { text-align: right; font-variant-numeric: tabular-nums; }
+    .big { font-size: 1.6rem; font-weight: 800; color: #fff; }
+    .privacy-note { border-left: 4px solid var(--accent); padding: .25rem 0 .25rem 1rem; color: var(--muted); }
+    footer { border-top: 1px solid var(--border); padding: 2rem 0 3rem; color: var(--muted); font-size: .88rem; }
+    .footer-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
+    .footer-links { display: flex; gap: 1.25rem; flex-wrap: wrap; }
+    .footer-links a { color: var(--muted); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <header><div class="container nav-bar">
+    <a class="brand" href="/"><img src="/icons/pocket-forge-labs.png" alt="" width="30" height="30" style="vertical-align:-8px;margin-right:9px;border-radius:7px" />Pocket Forge Labs</a>
+    <nav class="nav-links" aria-label="Primary Navigation"><a href="/#apps">Apps</a><a href="/tools/">Free Tools</a><a href="/#guides">Guides</a><a href="https://github.com/Kvnkillian" rel="noopener">GitHub</a></nav>
+  </div></header>
+  <main class="container">
+    <a class="back" href="/tools/">&larr; All free tools</a>
+
+    <h1>Social Post Character Counter</h1>
+    <p class="lead">Write once, check everywhere: live character counts against the limits for Bluesky, X, Threads, Mastodon, Instagram, LinkedIn, and Facebook.</p>
+    <p class="privacy-note">Private by design: counting happens in your browser. Your draft is never uploaded, sent, or stored.</p>
+    <div class="card">
+      <label for="post">Your post</label>
+      <textarea id="post" placeholder="Type or paste your post here&hellip;" aria-describedby="stats"></textarea>
+      <p id="stats" aria-live="polite"></p>
+    </div>
+    <section class="card" aria-live="polite" aria-atomic="true">
+      <h2 style="margin-top:0">Platform limits</h2>
+      <div id="results"></div>
+    </section>
+    <h2>How counting works</h2>
+    <p>Characters are counted as graphemes &mdash; what a person sees as one character, including emoji &mdash; using your browser&rsquo;s built-in segmenter where available. Some platforms count differently under the hood (X, for example, weights some characters and shortens links), so treat close calls as a warning to trim. Limits: Bluesky 300, X 280, Threads 500, Mastodon 500 (default; some instances allow more), Instagram captions 2,200, LinkedIn 3,000, Facebook 63,206.</p>
+    <div class="card"><h2 style="margin-top:0">Post everywhere from one place</h2>
+    <p><a href="/apps/anypost-hub.html">AnyPost Hub</a> is Pocket Forge Labs&rsquo; composer for drafting once and posting across your accounts, with per-platform limits handled for you.</p>
+    <p><a class="btn" href="/apps/anypost-hub.html">About AnyPost Hub</a></p></div>
+    <script>
+    (function(){
+      var platforms=[["Bluesky",300],["X",280],["Threads",500],["Mastodon",500],["Instagram",2200],["LinkedIn",3000],["Facebook",63206]];
+      var seg=null;try{seg=new Intl.Segmenter(undefined,{granularity:"grapheme"});}catch(e){}
+      function count(t){if(seg){var n=0;for(var s of seg.segment(t))n++;return n;}return Array.from(t).length;}
+      function calc(){
+        var t=document.getElementById("post").value;
+        var n=count(t);
+        var words=t.trim()?t.trim().split(/\s+/).length:0;
+        var tags=(t.match(/#[\p{L}\p{N}_]+/gu)||[]).length;
+        var mentions=(t.match(/@[\p{L}\p{N}_.]+/gu)||[]).length;
+        var secs=Math.round(words/200*60);
+        document.getElementById("stats").textContent=n+" characters \u00B7 "+words+" words \u00B7 "+tags+" hashtags \u00B7 "+mentions+" mentions \u00B7 about "+secs+" seconds to read";
+        var html="<table><caption>Characters used against each platform limit</caption><thead><tr><th scope=\"col\">Platform</th><th scope=\"col\" class=\"num\">Used / limit</th><th scope=\"col\" class=\"num\">Remaining</th><th scope=\"col\">Status</th></tr></thead><tbody>";
+        platforms.forEach(function(p){var rem=p[1]-n;html+="<tr><td>"+p[0]+"</td><td class=\"num\">"+n.toLocaleString()+" / "+p[1].toLocaleString()+"</td><td class=\"num\">"+rem.toLocaleString()+"</td><td>"+(rem>=0?"\u2713 Fits":"\u26A0 Over by "+Math.abs(rem).toLocaleString())+"</td></tr>";});
+        html+="</tbody></table>";
+        document.getElementById("results").innerHTML=html;
+      }
+      document.getElementById("post").addEventListener("input",calc);calc();
+    })();
+    </script>
+
+  </main>
+  <footer><div class="container footer-inner">
+    <div>&copy; 2026 Pocket Forge Labs. Built with clean HTML &amp; hosted on GitHub Pages.</div>
+    <div class="footer-links"><a href="/tools/">Free Tools</a><a href="https://github.com/Kvnkillian" rel="noopener">GitHub</a><a href="https://bsky.app/profile/pocketforgelabs.bsky.social" rel="noopener">Bluesky</a><a href="/reference/">5e Reference</a></div>
+  </div></footer>
+</body>
+</html>

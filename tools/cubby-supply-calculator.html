@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diaper &amp; Baby Supply Calculator — How Many Diapers Do I Need? | Pocket Forge Labs</title>
+  <meta name="description" content="Free diaper calculator: size by weight from the diaper size chart, days of stock left, run-out date, and how many diapers and wipes to buy for two weeks or a month. Runs entirely in your browser." />
+  <link rel="canonical" href="https://pocketforgelabs.app/tools/cubby-supply-calculator.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://pocketforgelabs.app/tools/cubby-supply-calculator.html" />
+  <meta property="og:title" content="Diaper &amp; Baby Supply Calculator — How Many Diapers Do I Need?" />
+  <meta property="og:description" content="Free diaper calculator: size by weight from the diaper size chart, days of stock left, run-out date, and how many diapers and wipes to buy for two weeks or a month. Runs entirely in your browser." />
+  <meta property="og:image" content="https://pocketforgelabs.app/og-pocket-forge-labs.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Diaper &amp; Baby Supply Calculator — How Many Diapers Do I Need?" />
+  <meta name="twitter:description" content="Free diaper calculator: size by weight from the diaper size chart, days of stock left, run-out date, and how many diapers and wipes to buy for two weeks or a month. Runs entirely in your browser." />
+  <meta name="twitter:image" content="https://pocketforgelabs.app/og-pocket-forge-labs.jpg" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Diaper & Baby Supply Calculator", "url": "https://pocketforgelabs.app/tools/cubby-supply-calculator.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "description": "Free diaper calculator: size by weight from the diaper size chart, days of stock left, run-out date, and how many diapers and wipes to buy for two weeks or a month. Runs entirely in your browser.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Organization", "name": "Pocket Forge Labs", "url": "https://pocketforgelabs.app/"}}</script>
+  <style>
+    :root { --bg: #0f1115; --fg: #f3f4f6; --muted: #b6bcc7; --accent: #f59e0b; --card: #181b22; --border: #2a2f3a; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: var(--bg); color: var(--fg); line-height: 1.65; -webkit-font-smoothing: antialiased; }
+    a { color: var(--accent); }
+    a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+    .container { max-width: 720px; margin: 0 auto; padding: 0 1.25rem; }
+    header { border-bottom: 1px solid var(--border); background: rgba(15,17,21,.9); position: sticky; top: 0; z-index: 20; }
+    .nav-bar { display: flex; align-items: center; justify-content: space-between; min-height: 64px; gap: 1rem; flex-wrap: wrap; }
+    .brand { font-weight: 700; font-size: 1.05rem; text-decoration: none; color: var(--fg); }
+    .nav-links { display: flex; gap: 1.25rem; font-size: .92rem; }
+    .nav-links a { color: var(--muted); text-decoration: none; }
+    .nav-links a:hover { color: var(--fg); }
+    main { padding: 2.5rem 0 4rem; }
+    .back { color: var(--muted); text-decoration: none; font-size: .9rem; }
+    h1 { font-size: 2rem; line-height: 1.2; margin: .5rem 0 1rem; color: #fff; letter-spacing: -.02em; }
+    h2 { font-size: 1.35rem; margin: 2.25rem 0 .75rem; color: #fff; }
+    p, li { color: #d1d5db; }
+    .lead { font-size: 1.12rem; color: var(--muted); }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1.5rem; margin: 1.5rem 0; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(200px,1fr)); gap: 1rem; }
+    label { display: block; font-weight: 600; margin-bottom: .35rem; color: #fff; }
+    .hint { font-size: .88rem; color: var(--muted); margin-top: .25rem; }
+    input, textarea, select { width: 100%; background: #0f1115; color: var(--fg); border: 1px solid #4b5563; border-radius: 8px; padding: .65rem .75rem; font: inherit; }
+    textarea { min-height: 9rem; resize: vertical; }
+    .btn { display: inline-block; background: var(--accent); color: #111; font-weight: 700; padding: .7rem 1.25rem; border-radius: 8px; text-decoration: none; border: 0; cursor: pointer; font: inherit; }
+    .btn-secondary { display: inline-block; background: transparent; border: 1px solid var(--border); color: var(--fg); font-weight: 600; padding: .7rem 1.25rem; border-radius: 8px; text-decoration: none; cursor: pointer; font: inherit; }
+    .presets { display: flex; flex-wrap: wrap; gap: .5rem; margin: .75rem 0 1.25rem; }
+    .presets button { background: transparent; border: 1px solid var(--border); color: var(--fg); border-radius: 999px; padding: .45rem 1rem; cursor: pointer; font: inherit; }
+    .presets button[aria-pressed="true"] { background: var(--accent); color: #111; font-weight: 700; border-color: var(--accent); }
+    table { width: 100%; border-collapse: collapse; margin: 1rem 0; }
+    caption { text-align: left; font-weight: 700; color: #fff; padding-bottom: .5rem; }
+    th, td { text-align: left; padding: .6rem .5rem; border-bottom: 1px solid var(--border); color: #d1d5db; }
+    th { color: #fff; }
+    .num { text-align: right; font-variant-numeric: tabular-nums; }
+    .big { font-size: 1.6rem; font-weight: 800; color: #fff; }
+    .privacy-note { border-left: 4px solid var(--accent); padding: .25rem 0 .25rem 1rem; color: var(--muted); }
+    footer { border-top: 1px solid var(--border); padding: 2rem 0 3rem; color: var(--muted); font-size: .88rem; }
+    .footer-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
+    .footer-links { display: flex; gap: 1.25rem; flex-wrap: wrap; }
+    .footer-links a { color: var(--muted); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <header><div class="container nav-bar">
+    <a class="brand" href="/"><img src="/icons/pocket-forge-labs.png" alt="" width="30" height="30" style="vertical-align:-8px;margin-right:9px;border-radius:7px" />Pocket Forge Labs</a>
+    <nav class="nav-links" aria-label="Primary Navigation"><a href="/#apps">Apps</a><a href="/tools/">Free Tools</a><a href="/#guides">Guides</a><a href="https://github.com/Kvnkillian" rel="noopener">GitHub</a></nav>
+  </div></header>
+  <main class="container">
+    <a class="back" href="/tools/">&larr; All free tools</a>
+
+    <h1>Diaper &amp; Baby Supply Calculator</h1>
+    <p class="lead">How many diapers do you actually need? Enter your baby&rsquo;s weight and age for a size recommendation from the diaper size chart, how long your current stock lasts, and how many to buy for two weeks or a month.</p>
+    <p class="privacy-note">Private by design: every calculation runs in your browser. Nothing you type is uploaded, sent, or stored.</p>
+    <form class="card" id="calc" aria-describedby="results-heading">
+      <div class="grid">
+        <div><label for="weight">Baby&rsquo;s weight</label><input id="weight" type="number" min="2" max="80" step="0.1" value="14" inputmode="decimal"></div>
+        <div><label for="unit">Weight unit</label><select id="unit"><option value="lb" selected>Pounds (lb)</option><option value="kg">Kilograms (kg)</option></select></div>
+        <div><label for="age">Age (months)</label><input id="age" type="number" min="0" max="48" step="1" value="4" inputmode="numeric"></div>
+        <div><label for="onhand">Diapers on hand</label><input id="onhand" type="number" min="0" step="1" value="60" inputmode="numeric"></div>
+        <div><label for="wipes">Wipes packs on hand</label><input id="wipes" type="number" min="0" step="1" value="3" inputmode="numeric"></div>
+        <div><label for="perpack">Wipes per pack</label><input id="perpack" type="number" min="1" step="1" value="72" inputmode="numeric"></div>
+        <div><label for="override">Diapers per day (optional override)</label><input id="override" type="number" min="1" max="30" step="1" placeholder="Auto by age" inputmode="numeric"><p class="hint">Leave blank to use the age-based estimate.</p></div>
+      </div>
+    </form>
+    <section class="card" aria-live="polite" aria-atomic="true">
+      <h2 id="results-heading" style="margin-top:0">Your estimate</h2>
+      <div id="results"></div>
+    </section>
+    <h2>Diaper size chart</h2>
+    <table><caption>Typical diaper sizes by weight (ranges overlap between brands)</caption>
+      <thead><tr><th scope="col">Size</th><th scope="col">Weight</th></tr></thead>
+      <tbody>
+        <tr><td>Newborn (NB)</td><td>Under 10 lb (4.5 kg)</td></tr>
+        <tr><td>1</td><td>8&ndash;14 lb (3.6&ndash;6.4 kg)</td></tr>
+        <tr><td>2</td><td>12&ndash;18 lb (5.4&ndash;8.2 kg)</td></tr>
+        <tr><td>3</td><td>16&ndash;28 lb (7.3&ndash;12.7 kg)</td></tr>
+        <tr><td>4</td><td>22&ndash;37 lb (10&ndash;16.8 kg)</td></tr>
+        <tr><td>5</td><td>27+ lb (12.2+ kg)</td></tr>
+        <tr><td>6</td><td>35+ lb (15.9+ kg)</td></tr>
+      </tbody></table>
+    <p>Because the ranges overlap, weight alone doesn&rsquo;t settle it: size up when you see frequent leaks or red marks around the legs and waist, even if your baby is still inside the current size&rsquo;s range.</p>
+    <h2>How many diapers per day?</h2>
+    <p>Newborns typically go through about 10 a day, dropping to roughly 8 at 1&ndash;3 months, 7 at 3&ndash;6 months, 6 at 6&ndash;12 months, and about 5 after the first birthday. Your baby will have their own pace &mdash; use the override if you know it. Wipes are estimated at 3 per change.</p>
+    <div class="card"><h2 style="margin-top:0">Never run out at 2 AM</h2>
+    <p>This calculator is a snapshot. <a href="/apps/cubby.html">Cubby</a> learns your household&rsquo;s actual pace, forecasts the run-out day for diapers, wipes, formula, and milk, and warns you while a shopping trip can still fix it. No account, no ads, no tracking.</p>
+    <p><a class="btn" href="https://apps.apple.com/us/app/cubby-baby-supply-tracker/id6825976780" rel="noopener">Download Cubby on the App Store</a> <a class="btn-secondary" href="/apps/cubby.html">About Cubby</a></p></div>
+    <script>
+    (function(){
+      var sizes=[["Newborn (NB)",0,10],["1",8,14],["2",12,18],["3",16,28],["4",22,37],["5",27,Infinity],["6",35,Infinity]];
+      function perDay(age){return age<1?10:age<3?8:age<6?7:age<12?6:5;}
+      function fmtDate(d){return d.toLocaleDateString(undefined,{weekday:"long",year:"numeric",month:"long",day:"numeric"});}
+      function calc(){
+        var w=parseFloat(document.getElementById("weight").value)||0;
+        if(document.getElementById("unit").value==="kg")w=w*2.20462;
+        var age=parseFloat(document.getElementById("age").value)||0;
+        var onhand=Math.max(0,parseFloat(document.getElementById("onhand").value)||0);
+        var wipes=Math.max(0,parseFloat(document.getElementById("wipes").value)||0);
+        var perpack=Math.max(1,parseFloat(document.getElementById("perpack").value)||72);
+        var ov=parseFloat(document.getElementById("override").value);
+        var rate=ov>0?ov:perDay(age);
+        var cur=null,next=null;
+        for(var i=0;i<sizes.length;i++){if(w>=sizes[i][1]&&w<sizes[i][2]){cur=sizes[i];next=sizes[i+1]||null;break;}}
+        if(!cur){cur=sizes[sizes.length-1];}
+        var days=rate>0?onhand/rate:0;
+        var out=new Date();out.setDate(out.getDate()+Math.floor(days));
+        var two=Math.max(0,Math.ceil(rate*14-onhand)),month=Math.max(0,Math.ceil(rate*30-onhand));
+        var wipesTotal=wipes*perpack,wipesDays=rate>0?wipesTotal/(rate*3):0;
+        var wipesMonth=Math.max(0,Math.ceil((rate*3*30-wipesTotal)/perpack));
+        document.getElementById("results").innerHTML=
+        "<p>Recommended size: <span class=\"big\">"+cur[0]+"</span>"+(next?" &mdash; next size up is <strong>"+next[0]+"</strong> (from "+next[1]+" lb). Size up early if leaks or red marks show up.":"")+"</p>"+
+        "<p>At about <strong>"+rate+" diapers a day</strong>, your <strong>"+onhand+"</strong> on hand last about <strong>"+days.toFixed(1)+" days</strong> &mdash; you run out around <strong>"+fmtDate(out)+"</strong>.</p>"+
+        "<p>To cover the next <strong>2 weeks</strong>, buy about <strong>"+two+" more diapers</strong>. For a <strong>full month</strong>, about <strong>"+month+" more</strong>.</p>"+
+        "<p>Wipes: "+wipesTotal+" wipes on hand last about <strong>"+wipesDays.toFixed(1)+" days</strong> at 3 per change. For a month you&rsquo;d want about <strong>"+wipesMonth+" more pack"+(wipesMonth===1?"":"s")+"</strong>.</p>";
+      }
+      ["weight","unit","age","onhand","wipes","perpack","override"].forEach(function(id){document.getElementById(id).addEventListener("input",calc);});
+      calc();
+    })();
+    </script>
+
+  </main>
+  <footer><div class="container footer-inner">
+    <div>&copy; 2026 Pocket Forge Labs. Built with clean HTML &amp; hosted on GitHub Pages.</div>
+    <div class="footer-links"><a href="/tools/">Free Tools</a><a href="https://github.com/Kvnkillian" rel="noopener">GitHub</a><a href="https://bsky.app/profile/pocketforgelabs.bsky.social" rel="noopener">Bluesky</a><a href="/reference/">5e Reference</a></div>
+  </div></footer>
+</body>
+</html>
