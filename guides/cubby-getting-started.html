@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Getting Started with Cubby — Kevin Killian</title>
+  <meta name="description" content="Set up Cubby's shelf, log supplies as you use them, and let run-out forecasts and low-stock alerts warn you before diapers, wipes, formula, or milk run out." />
+  <link rel="canonical" href="https://kvnkillian.github.io/guides/cubby-getting-started.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://kvnkillian.github.io/guides/cubby-getting-started.html" />
+  <meta property="og:title" content="Getting Started with Cubby" />
+  <meta property="og:description" content="Set up Cubby's shelf, log supplies as you use them, and let run-out forecasts and low-stock alerts warn you before diapers, wipes, formula, or milk run out." />
+  <meta property="og:image" content="https://kvnkillian.github.io/og-image-2026.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Getting Started with Cubby" />
+  <meta name="twitter:description" content="Set up Cubby's shelf, log supplies as you use them, and let run-out forecasts and low-stock alerts warn you before diapers, wipes, formula, or milk run out." />
+  <meta name="twitter:image" content="https://kvnkillian.github.io/og-image-2026.jpg" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Getting Started with Cubby",
+  "description": "Set up Cubby's shelf, log supplies as you use them, and let run-out forecasts and low-stock alerts warn you before diapers, wipes, formula, or milk run out.",
+  "author": {
+    "@type": "Person",
+    "name": "Kevin Killian"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Kevin Killian",
+    "url": "https://kvnkillian.github.io/"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://kvnkillian.github.io/guides/cubby-getting-started.html"
+  }
+}
+  </script>
+  <style>
+    :root { --bg: #0f1115; --fg: #f3f4f6; --muted: #9ca3af; --accent: #f59e0b; --card: #181b22; --border: #2a2f3a; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: var(--bg); color: var(--fg); line-height: 1.65; -webkit-font-smoothing: antialiased; }
+    a { color: inherit; }
+    .container { max-width: 720px; margin: 0 auto; padding: 0 1.25rem; }
+    header { border-bottom: 1px solid var(--border); background: rgba(15, 17, 21, 0.9); backdrop-filter: blur(12px); position: sticky; top: 0; z-index: 20; }
+    .nav-bar { display: flex; align-items: center; justify-content: space-between; min-height: 64px; gap: 1rem; flex-wrap: wrap; }
+    .brand { font-weight: 700; font-size: 1.05rem; text-decoration: none; letter-spacing: -0.01em; color: var(--fg); }
+    .nav-links { display: flex; gap: 1.25rem; font-size: 0.92rem; color: var(--muted); }
+    .nav-links a { text-decoration: none; }
+    .nav-links a:hover { color: var(--fg); }
+    main { padding: 2.5rem 0 4rem; }
+    .back { color: var(--muted); text-decoration: none; font-size: 0.9rem; }
+    .back:hover { color: var(--accent); }
+    h1 { font-size: 2rem; line-height: 1.2; margin: 0.5rem 0 1rem; color: #fff; letter-spacing: -0.02em; }
+    h2 { font-size: 1.35rem; margin: 2.25rem 0 0.75rem; color: #fff; }
+    p, li { color: #d1d5db; }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 2rem; }
+    code { background: var(--card); border: 1px solid var(--border); border-radius: 6px; padding: 0.1rem 0.4rem; font-size: 0.88rem; color: var(--fg); }
+    pre { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 1rem 1.25rem; overflow-x: auto; }
+    pre code { background: none; border: none; padding: 0; }
+    .cta-box { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1.5rem; margin: 2.5rem 0; }
+    .cta-box h3 { margin-top: 0; color: #fff; }
+    .btn { display: inline-block; background: var(--accent); color: #111; font-weight: 600; padding: 0.7rem 1.25rem; border-radius: 8px; text-decoration: none; margin-top: 0.5rem; }
+    .btn:hover { opacity: 0.9; }
+    .btn-secondary { display: inline-block; background: transparent; border: 1px solid var(--border); color: var(--fg); font-weight: 600; padding: 0.7rem 1.25rem; border-radius: 8px; text-decoration: none; margin-top: 0.5rem; }
+    .btn-secondary:hover { background: var(--card); }
+    .actions { display: flex; flex-wrap: wrap; gap: 0.65rem; }
+    footer { border-top: 1px solid var(--border); padding: 2rem 0 3rem; color: var(--muted); font-size: 0.88rem; }
+    .footer-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+    .footer-links { display: flex; gap: 1.25rem; flex-wrap: wrap; }
+    .footer-links a { color: var(--muted); text-decoration: none; }
+    .footer-links a:hover { color: var(--fg); }
+    </style>
+</head>
+<body>
+  <header>
+    <div class="container nav-bar">
+      <a class="brand" href="/">Kevin Killian</a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="/#apps">Apps</a>
+        <a href="/#guides">Guides</a>
+        <a href="https://github.com/Kvnkillian" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <a class="back" href="/">&larr; Back to all apps</a>
+    <article>
+      <header style="position: static; background: none; border: none; backdrop-filter: none;">
+        <h1>Getting Started with Cubby</h1>
+        <p class="meta">Cubby Guide &bull; On the App Store for iPhone &amp; iPad</p>
+      </header>
+      <p>Cubby tracks the supplies you can&rsquo;t afford to run out of &mdash; diapers, wipes, formula, and milk &mdash; learns your household&rsquo;s pace, and warns you before you run out. It is private by design: no account, no ads, and no tracking.</p>
+      <h2>1. Start with the shelf</h2>
+      <p>Every supply gets its own compartment on the Cubby Shelf: diapers by size, wipes, formula by can, and milk across freezer, deep freezer, and fridge. Enter what you have on hand for each one, and Cubby has its starting counts. If you have a Babylist registry, Cubby can turn it into your starting shelf instead of making you type everything in.</p>
+      <h2>2. Log as you go</h2>
+      <p>Counts only stay honest if logging is effortless. Cubby logs feeds, sleep, and diaper changes in one tap &mdash; and logging a change takes a diaper off the shelf automatically. A paper daycare day sheet can be read into the day&rsquo;s log, and you review every entry before anything is saved.</p>
+      <h2>3. Let the forecast do the math</h2>
+      <p>Cubby works out how fast your household actually uses each supply from the last 7 days of real use, then forecasts the day you&rsquo;ll run out &mdash; not just how many are left. Two free alerts watch each supply: one when the count drops to 10, and one when the forecast says you&rsquo;ll run out within 3 days, while a trip can still fix it.</p>
+      <h2>4. Shop from the list it writes</h2>
+      <p>Anything running low lands on the shopping list on its own, per size, with the pack math done for you. Doctor visits bring reminders and a one-page report, and your data can be exported at any time.</p>
+      <h2>Sharing the shelf</h2>
+      <p>Pair two phones and both parents see the same counts, synced directly from phone to phone over an encrypted connection &mdash; no server in the middle, and joining is free. Cubby is free for the essentials, with an optional one-time Household Unlock and no subscription.</p>
+      <p>One boundary worth knowing: Cubby records what happened and hands it back as counts, forecasts, and totals. It doesn&rsquo;t recommend amounts, schedules, or anything medical &mdash; the numbers are arithmetic on your own log.</p>
+      <aside class="cta-box">
+        <h3>About Cubby</h3>
+        <p>Cubby is free on the App Store for iPhone and iPad, with an optional $9.99 one-time Household Unlock. No account and no subscription.</p>
+        <div class="actions">
+          <a class="btn" href="/apps/cubby.html">About Cubby</a>
+          <a class="btn-secondary" href="/privacy/cubby.html">Privacy Policy</a>
+        </div>
+      </aside>
+    </article>
+  </main>
+  <footer>
+    <div class="container footer-inner">
+      <div>&copy; 2026 Kevin Killian. Built with clean HTML &amp; hosted on GitHub Pages.</div>
+      <div class="footer-links">
+        <a href="https://github.com/Kvnkillian" rel="noopener">GitHub</a>
+        <a href="https://bsky.app/profile/kvnkillian.bsky.social" rel="noopener">Bluesky</a>
+        <a href="https://discord.gg/4XAQzQBccQ" rel="noopener">Discord</a>
+        <a href="https://buttondown.com/foldandroll" rel="noopener">Newsletter</a>
+        <a href="/reference/">5e Reference</a>
+        <a href="/privacy/fold-and-roll.html">Fold&amp;Roll Privacy</a>
+        <a href="/privacy/anykey-remote.html">AnyKey Privacy</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
