@@ -380,7 +380,6 @@
 <url><loc>https://kvnkillian.github.io/reference/monsters/crab.html</loc><lastmod>2026-11-15</lastmod></url>
 <url><loc>https://kvnkillian.github.io/reference/monsters/crocodile.html</loc><lastmod>2026-11-15</lastmod></url>
 <url><loc>https://kvnkillian.github.io/reference/monsters/cult-fanatic.html</loc><lastmod>2026-11-15</lastmod></url>
-<url><loc>https://kvnkillian.github.io/reference/monsters/cultist-fanatic.html</loc><lastmod>2026-11-15</lastmod></url>
 <url><loc>https://kvnkillian.github.io/reference/monsters/cultist.html</loc><lastmod>2026-11-15</lastmod></url>
 <url><loc>https://kvnkillian.github.io/reference/monsters/darkmantle.html</loc><lastmod>2026-11-15</lastmod></url>
 <url><loc>https://kvnkillian.github.io/reference/monsters/death-dog.html</loc><lastmod>2026-11-15</lastmod></url>
@@ -411,7 +410,6 @@
 <url><loc>https://kvnkillian.github.io/reference/monsters/fire-giant.html</loc><lastmod>2026-11-15</lastmod></url>
 <url><loc>https://kvnkillian.github.io/reference/monsters/flesh-golem.html</loc><lastmod>2026-11-15</lastmod></url>
 <url><loc>https://kvnkillian.github.io/reference/monsters/flying-snake.html</loc><lastmod>2026-11-15</lastmod></url>
-<url><loc>https://kvnkillian.github.io/reference/monsters/flying-sword.html</loc><lastmod>2026-11-15</lastmod></url>
 <url><loc>https://kvnkillian.github.io/reference/monsters/frog.html</loc><lastmod>2026-11-15</lastmod></url>
 <url><loc>https://kvnkillian.github.io/reference/monsters/frost-giant.html</loc><lastmod>2026-11-15</lastmod></url>
 <url><loc>https://kvnkillian.github.io/reference/monsters/gargoyle.html</loc><lastmod>2026-11-15</lastmod></url>
@@ -441,11 +439,9 @@
 <url><loc>https://kvnkillian.github.io/reference/monsters/giant-rat.html</loc><lastmod>2026-11-15</lastmod></url>
 <url><loc>https://kvnkillian.github.io/reference/monsters/giant-scorpion.html</loc><lastmod>2026-11-15</lastmod></url>
 <url><loc>https://kvnkillian.github.io/reference/monsters/giant-sea-horse.html</loc><lastmod>2026-11-15</lastmod></url>
-<url><loc>https://kvnkillian.github.io/reference/monsters/giant-seahorse.html</loc><lastmod>2026-11-15</lastmod></url>
 <url><loc>https://kvnkillian.github.io/reference/monsters/giant-shark.html</loc><lastmod>2026-11-15</lastmod></url>
 <url><loc>https://kvnkillian.github.io/reference/monsters/giant-spider.html</loc><lastmod>2026-11-15</lastmod></url>
 <url><loc>https://kvnkillian.github.io/reference/monsters/giant-toad.html</loc><lastmod>2026-11-15</lastmod></url>
-<url><loc>https://kvnkillian.github.io/reference/monsters/giant-venomous-snake.html</loc><lastmod>2026-11-15</lastmod></url>
 <url><loc>https://kvnkillian.github.io/reference/monsters/giant-vulture.html</loc><lastmod>2026-11-15</lastmod></url>
 <url><loc>https://kvnkillian.github.io/reference/monsters/giant-wasp.html</loc><lastmod>2026-11-15</lastmod></url>
 <url><loc>https://kvnkillian.github.io/reference/monsters/giant-weasel.html</loc><lastmod>2026-11-15</lastmod></url>
@@ -1027,7 +1023,7 @@
 <url><loc>https://kvnkillian.github.io/reference/spells/wish.html</loc><lastmod>2026-11-15</lastmod></url>
 <url><loc>https://kvnkillian.github.io/reference/spells/word-of-recall.html</loc><lastmod>2026-11-15</lastmod></url>
 <url><loc>https://kvnkillian.github.io/reference/spells/zone-of-truth.html</loc><lastmod>2026-11-15</lastmod></url>
- <url><loc>https://kvnkillian.github.io/table-notes.html</loc><lastmod>2026-12-08</lastmod></url>
+ <url><loc>https://kvnkillian.github.io/table-notes.html</loc><lastmod>2026-12-02</lastmod></url>
  <url><loc>https://kvnkillian.github.io/initiative-tracking.html</loc><lastmod>2026-12-02</lastmod></url>
   <url>
     <loc>https://kvnkillian.github.io/apps/anykey-remote.html</loc>
@@ -1074,7 +1070,27 @@
     <lastmod>2026-12-06</lastmod>
   </url>
   <url>
-    <loc>https://kvnkillian.github.io/playing-5e-solo.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <loc>https://kvnkillian.github.io/apps/anybot-hub.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://kvnkillian.github.io/apps/anypost-hub.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://kvnkillian.github.io/apps/rewind.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://kvnkillian.github.io/privacy/anybot-hub.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://kvnkillian.github.io/privacy/anypost-hub.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://kvnkillian.github.io/privacy/rewind.html</loc>
+    <lastmod>2026-12-12</lastmod>
   </url>
 </urlset>
