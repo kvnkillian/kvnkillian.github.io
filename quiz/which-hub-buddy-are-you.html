@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Which Hub Buddy Are You? | Pocket Forge Labs</title>
+  <meta name="description" content="Answer seven questions and meet your AnyBot Hub buddy: Sprout Puff, Horned Sprite, Fuzzy Blob, Visor Bot, or Cloud Sprite." />
+  <link rel="canonical" href="https://pocketforgelabs.app/quiz/which-hub-buddy-are-you.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://pocketforgelabs.app/quiz/which-hub-buddy-are-you.html" />
+  <meta property="og:title" content="Which Hub Buddy Are You?" />
+  <meta property="og:description" content="Seven questions. Five buddies. One match. Meet the AnyBot Hub buddy who works the way you do." />
+  <meta property="og:image" content="https://pocketforgelabs.app/quiz/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Which Hub Buddy Are You?" />
+  <meta name="twitter:description" content="Seven questions. Five buddies. One match. Meet the AnyBot Hub buddy who works the way you do." />
+  <meta name="twitter:image" content="https://pocketforgelabs.app/quiz/og-image.jpg" />
+  <style>
+    :root {
+      --bg: #0f1115; --fg: #f3f4f6; --muted: #b6bcc7; --accent: #f59e0b;
+      --accent-ink: #1a1205; --card: #181b22; --card-hover: #1e222c;
+      --border: #3a4152; --error: #fca5a5;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; background: var(--bg); color: var(--fg); line-height: 1.65;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); }
+    a:hover { text-decoration-thickness: 2px; }
+    :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+    .skip-link {
+      position: absolute; left: 1rem; top: -4rem; z-index: 50; padding: 0.6rem 1rem;
+      background: var(--accent); color: var(--accent-ink); font-weight: 700; border-radius: 0 0 8px 8px;
+    }
+    .skip-link:focus { top: 0; }
+    .container { max-width: 760px; margin: 0 auto; padding: 0 1.25rem; }
+    header { border-bottom: 1px solid var(--border); background: rgba(15, 17, 21, 0.92); position: sticky; top: 0; z-index: 20; }
+    .nav-bar { display: flex; align-items: center; justify-content: space-between; min-height: 64px; gap: 1rem; flex-wrap: wrap; }
+    .brand { font-weight: 700; font-size: 1.05rem; text-decoration: none; letter-spacing: -0.01em; color: var(--fg); }
+    .nav-links { display: flex; gap: 1.25rem; font-size: 0.92rem; }
+    .nav-links a { color: var(--muted); text-decoration: none; }
+    .nav-links a:hover { color: var(--fg); text-decoration: underline; }
+    main { padding: 2.5rem 0 4rem; }
+    .badge {
+      display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.04em;
+      text-transform: uppercase; padding: 0.25rem 0.7rem; border-radius: 999px;
+      background: rgba(245, 158, 11, 0.16); color: #fbbf24; border: 1px solid rgba(245, 158, 11, 0.45);
+    }
+    h1 { font-size: clamp(2rem, 6vw, 2.9rem); line-height: 1.12; margin: 0.75rem 0 1rem; color: #fff; letter-spacing: -0.02em; }
+    h2 { font-size: 1.35rem; line-height: 1.3; margin: 0 0 0.75rem; color: #fff; }
+    p, li { color: #d8dce4; }
+    .lead { font-size: 1.12rem; color: var(--muted); margin: 0 0 1.5rem; }
+    .buddy-row {
+      list-style: none; margin: 1.5rem 0 0.5rem; padding: 1rem; display: grid;
+      grid-template-columns: repeat(5, 1fr); gap: 0.5rem; text-align: center;
+      background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    }
+    .buddy-row figure { margin: 0; }
+    .buddy-row img { width: 100%; max-width: 120px; height: auto; }
+    .buddy-row figcaption { font-size: 0.82rem; font-weight: 600; color: var(--muted); }
+    .progress {
+      position: sticky; top: 64px; z-index: 10; margin: 2rem 0 1.25rem; padding: 0.7rem 1rem;
+      background: var(--card); border: 1px solid var(--border); border-radius: 12px; font-weight: 600;
+    }
+    .progress-track { height: 8px; margin-top: 0.45rem; background: #262b36; border-radius: 999px; overflow: hidden; }
+    .progress-fill { height: 100%; width: 0; background: var(--accent); transition: width 0.25s ease; }
+    fieldset {
+      margin: 0 0 1.25rem; padding: 1.25rem; border: 1px solid var(--border);
+      border-radius: 16px; background: var(--card);
+    }
+    fieldset:focus { outline: 3px solid var(--accent); outline-offset: 3px; }
+    legend { float: left; width: 100%; padding: 0; margin-bottom: 1rem; font-size: 1.08rem; font-weight: 700; color: #fff; }
+    legend + * { clear: both; }
+    .q-number { color: #fbbf24; }
+    .answers { display: grid; gap: 0.65rem; }
+    .answer {
+      display: flex; align-items: flex-start; gap: 0.75rem; padding: 0.85rem 1rem;
+      border: 2px solid var(--border); border-radius: 12px; cursor: pointer; color: #e5e8ee;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+    .answer:hover { background: var(--card-hover); }
+    .answer:focus-within { outline: 3px solid var(--accent); outline-offset: 2px; }
+    .answer:has(input:checked) { border-color: var(--accent); background: rgba(245, 158, 11, 0.12); }
+    .answer:has(input:checked)::after { content: "Selected"; margin-left: auto; font-size: 0.78rem; font-weight: 700; color: #fbbf24; white-space: nowrap; }
+    .answer input { width: 1.25rem; height: 1.25rem; margin: 0.2rem 0 0; flex: none; accent-color: var(--accent); }
+    .error-summary {
+      display: none; margin: 0 0 1.25rem; padding: 1rem 1.25rem; border: 2px solid var(--error);
+      border-radius: 12px; background: rgba(185, 28, 28, 0.16); color: #fecaca; font-weight: 600;
+    }
+    .error-summary.show { display: block; }
+    .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.5rem; }
+    button, .button-link {
+      display: inline-block; padding: 0.85rem 1.4rem; border-radius: 12px; border: 2px solid var(--accent);
+      font: inherit; font-weight: 700; cursor: pointer; text-decoration: none; text-align: center;
+    }
+    .btn-primary { background: var(--accent); color: var(--accent-ink); }
+    .btn-primary:hover { background: #fbbf24; }
+    .btn-secondary { background: transparent; color: #fbbf24; }
+    .btn-secondary:hover { background: rgba(245, 158, 11, 0.14); }
+    .result {
+      display: none; margin-top: 2.5rem; padding: 2rem 1.5rem; text-align: center;
+      background: var(--card); border: 2px solid var(--accent); border-radius: 20px;
+    }
+    .result.show { display: block; }
+    .result:focus { outline: 3px solid var(--accent); outline-offset: 3px; }
+    .result img { width: min(280px, 70vw); height: auto; }
+    .result .you-are { margin: 0.5rem 0 0; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; font-size: 0.85rem; }
+    .result h2 { font-size: clamp(1.8rem, 5vw, 2.4rem); margin: 0.25rem 0 0.5rem; }
+    .result .tagline { font-size: 1.1rem; font-weight: 700; color: #fbbf24; margin: 0 0 1rem; }
+    .result .blurb { max-width: 34rem; margin: 0 auto 1.25rem; text-align: left; }
+    .result .traits { max-width: 34rem; margin: 0 auto 1.25rem; padding-left: 1.25rem; text-align: left; }
+    .score-line { color: var(--muted); font-size: 0.92rem; }
+    .result .actions { justify-content: center; }
+    .status { min-height: 1.65em; font-weight: 600; color: #fbbf24; }
+    .cta-box { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 1.5rem; margin: 2.5rem 0 0; }
+    footer { border-top: 1px solid var(--border); padding: 2rem 0 3rem; color: var(--muted); font-size: 0.88rem; }
+    .footer-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+    .footer-links { display: flex; gap: 1.25rem; flex-wrap: wrap; }
+    .footer-links a { color: var(--muted); }
+    .footer-links a:hover { color: var(--fg); }
+    @media (max-width: 560px) {
+      .buddy-row { grid-template-columns: repeat(3, 1fr); }
+      .progress { top: 0; position: static; }
+      .answer:has(input:checked)::after { content: ""; }
+      button, .button-link { width: 100%; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition: none !important; animation: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#quiz">Skip to the quiz</a>
+  <header>
+    <div class="container nav-bar">
+      <a class="brand" href="/">Pocket Forge Labs</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="/#apps">Apps</a>
+        <a href="/#guides">Guides</a>
+        <a href="https://github.com/Kvnkillian" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <span class="badge">AnyBot Hub quiz</span>
+    <h1>Which Hub Buddy are you?</h1>
+    <p class="lead">Seven questions. Five buddies. One match. Answer the way you actually work, and meet the AnyBot Hub buddy who works that way too.</p>
+
+    <ul class="buddy-row" aria-label="The five Hub Buddies">
+      <li><figure><img src="images/sprout-puff-waving.webp" alt="Sprout Puff waving" width="512" height="512"><figcaption>Sprout Puff</figcaption></figure></li>
+      <li><figure><img src="images/horned-sprite-waving.webp" alt="Horned Sprite waving" width="512" height="512"><figcaption>Horned Sprite</figcaption></figure></li>
+      <li><figure><img src="images/fuzzy-blob-waving.webp" alt="Fuzzy Blob waving" width="512" height="512"><figcaption>Fuzzy Blob</figcaption></figure></li>
+      <li><figure><img src="images/visor-bot-waving.webp" alt="Visor Bot waving" width="512" height="512"><figcaption>Visor Bot</figcaption></figure></li>
+      <li><figure><img src="images/cloud-sprite-waving.webp" alt="Cloud Sprite waving" width="512" height="512"><figcaption>Cloud Sprite</figcaption></figure></li>
+    </ul>
+
+    <form id="quiz" novalidate>
+      <p class="progress">
+        <span id="progress-text" role="status" aria-live="polite">0 of 7 questions answered.</span>
+        <span class="progress-track" aria-hidden="true"><span class="progress-fill" id="progress-fill" style="display:block"></span></span>
+      </p>
+
+      <div class="error-summary" id="error-summary" role="alert" tabindex="-1"></div>
+
+      <fieldset id="q1" tabindex="-1">
+        <legend><span class="q-number">Question 1 of 7.</span> A brand-new project lands in your lap. Your first move?</legend>
+        <div class="answers">
+          <label class="answer"><input type="radio" name="q1" value="visor-bot"> Map the steps, name the risks, then begin.</label>
+          <label class="answer"><input type="radio" name="q1" value="sprout-puff"> Make a rough first draft today and improve it as I go.</label>
+          <label class="answer"><input type="radio" name="q1" value="cloud-sprite"> Sit with the idea a while and let the shape of it form.</label>
+          <label class="answer"><input type="radio" name="q1" value="horned-sprite"> Try the bold version first. Safe is boring.</label>
+          <label class="answer"><input type="radio" name="q1" value="fuzzy-blob"> Ask who it helps, then make sure they feel supported.</label>
+        </div>
+      </fieldset>
+
+      <fieldset id="q2" tabindex="-1">
+        <legend><span class="q-number">Question 2 of 7.</span> Friends and teammates come to you most often for…</legend>
+        <div class="answers">
+          <label class="answer"><input type="radio" name="q2" value="fuzzy-blob"> A steady hand and someone who listens first.</label>
+          <label class="answer"><input type="radio" name="q2" value="cloud-sprite"> A fresh angle nobody else thought of.</label>
+          <label class="answer"><input type="radio" name="q2" value="sprout-puff"> Momentum — getting the first version out the door.</label>
+          <label class="answer"><input type="radio" name="q2" value="visor-bot"> Exact answers, checked twice.</label>
+          <label class="answer"><input type="radio" name="q2" value="horned-sprite"> Permission to break a rule that needs breaking.</label>
+        </div>
+      </fieldset>
+
+      <fieldset id="q3" tabindex="-1">
+        <legend><span class="q-number">Question 3 of 7.</span> You get one free hour with no obligations. You spend it…</legend>
+        <div class="answers">
+          <label class="answer"><input type="radio" name="q3" value="horned-sprite"> Starting the mischievous side project I keep talking about.</label>
+          <label class="answer"><input type="radio" name="q3" value="visor-bot"> Tidying a system until every piece is in its place.</label>
+          <label class="answer"><input type="radio" name="q3" value="fuzzy-blob"> Checking in on people I care about.</label>
+          <label class="answer"><input type="radio" name="q3" value="cloud-sprite"> Daydreaming, sketching, following a strange idea.</label>
+          <label class="answer"><input type="radio" name="q3" value="sprout-puff"> Practising something small so tomorrow-me is better at it.</label>
+        </div>
+      </fieldset>
+
+      <fieldset id="q4" tabindex="-1">
+        <legend><span class="q-number">Question 4 of 7.</span> The plan goes sideways halfway through. You…</legend>
+        <div class="answers">
+          <label class="answer"><input type="radio" name="q4" value="cloud-sprite"> Ask what this detour might be trying to teach us.</label>
+          <label class="answer"><input type="radio" name="q4" value="horned-sprite"> Improvise loudly and turn the mess into the best part.</label>
+          <label class="answer"><input type="radio" name="q4" value="visor-bot"> Stop, find the exact failure point, and fix that first.</label>
+          <label class="answer"><input type="radio" name="q4" value="sprout-puff"> Ship the smaller version, learn, and grow it back up.</label>
+          <label class="answer"><input type="radio" name="q4" value="fuzzy-blob"> Make sure everyone is okay before touching the problem.</label>
+        </div>
+      </fieldset>
+
+      <fieldset id="q5" tabindex="-1">
+        <legend><span class="q-number">Question 5 of 7.</span> Pick the motto you would pin above your desk.</legend>
+        <div class="answers">
+          <label class="answer"><input type="radio" name="q5" value="sprout-puff"> “First draft first. Better every round.”</label>
+          <label class="answer"><input type="radio" name="q5" value="fuzzy-blob"> “Nobody carries the heavy thing alone.”</label>
+          <label class="answer"><input type="radio" name="q5" value="horned-sprite"> “Ask forgiveness, not permission.”</label>
+          <label class="answer"><input type="radio" name="q5" value="cloud-sprite"> “Leave room for wonder.”</label>
+          <label class="answer"><input type="radio" name="q5" value="visor-bot"> “Measure twice. Ship once.”</label>
+        </div>
+      </fieldset>
+
+      <fieldset id="q6" tabindex="-1">
+        <legend><span class="q-number">Question 6 of 7.</span> In the group chat, you are usually the one who…</legend>
+        <div class="answers">
+          <label class="answer"><input type="radio" name="q6" value="visor-bot"> Posts the summary with the decision and the deadline.</label>
+          <label class="answer"><input type="radio" name="q6" value="cloud-sprite"> Drops the unexpected idea at midnight.</label>
+          <label class="answer"><input type="radio" name="q6" value="horned-sprite"> Starts the playful argument everyone secretly enjoys.</label>
+          <label class="answer"><input type="radio" name="q6" value="fuzzy-blob"> Notices who has gone quiet and checks on them.</label>
+          <label class="answer"><input type="radio" name="q6" value="sprout-puff"> Shares progress, even when it is still rough.</label>
+        </div>
+      </fieldset>
+
+      <fieldset id="q7" tabindex="-1">
+        <legend><span class="q-number">Question 7 of 7.</span> Which compliment would mean the most to you?</legend>
+        <div class="answers">
+          <label class="answer"><input type="radio" name="q7" value="cloud-sprite"> “You imagine things the rest of us cannot reach yet.”</label>
+          <label class="answer"><input type="radio" name="q7" value="sprout-puff"> “You keep growing, and it pulls the rest of us along.”</label>
+          <label class="answer"><input type="radio" name="q7" value="visor-bot"> “When you say it is done, it is done right.”</label>
+          <label class="answer"><input type="radio" name="q7" value="horned-sprite"> “You are fearless, and it makes everything more fun.”</label>
+          <label class="answer"><input type="radio" name="q7" value="fuzzy-blob"> “People feel better just having you on the team.”</label>
+        </div>
+      </fieldset>
+
+      <div class="actions">
+        <button type="submit" class="btn-primary">Reveal my Hub Buddy</button>
+      </div>
+    </form>
+
+    <section class="result" id="result" tabindex="-1" aria-labelledby="result-name">
+      <img id="result-img" src="images/sprout-puff-celebrating.webp" alt="" width="512" height="512">
+      <p class="you-are">Your Hub Buddy is</p>
+      <h2 id="result-name">Sprout Puff</h2>
+      <p class="tagline" id="result-tagline"></p>
+      <p class="blurb" id="result-blurb"></p>
+      <ul class="traits" id="result-traits"></ul>
+      <p class="score-line" id="result-score"></p>
+      <div class="actions">
+        <button type="button" class="btn-primary" id="download-card">Download my result card (PNG)</button>
+        <button type="button" class="btn-secondary" id="copy-result">Copy my result as text</button>
+        <button type="button" class="btn-secondary" id="retake">Take the quiz again</button>
+      </div>
+      <p class="status" id="result-status" role="status" aria-live="polite"></p>
+      <p>Want a whole roster of buddies like this one, each with its own personality, model, and memory?
+        <a href="../apps/anybot-hub.html">Meet AnyBot Hub</a> — coming soon for iPhone and Mac.</p>
+    </section>
+
+    <div class="cta-box">
+      <h2>About the buddies</h2>
+      <p>The Hub Buddies live in <a href="../apps/anybot-hub.html">AnyBot Hub</a>, a Pocket Forge Labs app in the works for iPhone and Mac. Build a roster of AI buddies, chat together or one at a time, and keep it all private on your devices. This quiz runs entirely on this page — your answers are never sent anywhere.</p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>&copy; 2026 Pocket Forge Labs.</div>
+      <div class="footer-links">
+        <a href="../apps/anybot-hub.html">AnyBot Hub</a>
+        <a href="/">All apps</a>
+        <a href="https://github.com/Kvnkillian" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    "use strict";
+    var BUDDIES = {
+      "sprout-puff": {
+        name: "Sprout Puff",
+        tagline: "First drafts and steady growth.",
+        blurb: "You start before you feel ready, and that is your superpower. Where other people wait for the perfect plan, you plant a first draft, learn from what sprouts, and come back stronger every round. Teams move because you are willing to be rough in public and better by Friday.",
+        traits: ["Superpower: turning a blank page into momentum.", "Growth edge: remembering to rest between rounds of improvement.", "In AnyBot Hub: the buddy who drafts first and iterates with you."],
+        img: "images/sprout-puff-celebrating.webp",
+        alt: "Sprout Puff celebrating with arms raised"
+      },
+      "horned-sprite": {
+        name: "Horned Sprite",
+        tagline: "Bold, mischievous, and allergic to boring.",
+        blurb: "You are the spark. Rules are starting points, plans are suggestions, and the bold version is always worth trying first. Your mischief is not chaos for its own sake — it is how you find the door nobody else noticed, and how you remind everyone that work can be fun.",
+        traits: ["Superpower: courage that makes the whole team braver.", "Growth edge: finishing the wild idea, not just launching it.", "In AnyBot Hub: the buddy who pushes you past the safe answer."],
+        img: "images/horned-sprite-celebrating.webp",
+        alt: "Horned Sprite celebrating with arms raised"
+      },
+      "fuzzy-blob": {
+        name: "Fuzzy Blob",
+        tagline: "Warm, steady, and first to help.",
+        blurb: "You notice people. Before the deadline, before the deliverable, you check who is struggling and who has gone quiet — and then you help carry the heavy thing. Your warmth is not softness; it is the reason teams hold together when the work gets hard.",
+        traits: ["Superpower: making people feel supported and heard.", "Growth edge: asking for help as readily as you offer it.", "In AnyBot Hub: the buddy who keeps the roster kind and grounded."],
+        img: "images/fuzzy-blob-celebrating.webp",
+        alt: "Fuzzy Blob celebrating with arms raised"
+      },
+      "visor-bot": {
+        name: "Visor Bot",
+        tagline: "Precise, prepared, and right the first time.",
+        blurb: "You measure twice. While everyone else is guessing, you have already mapped the steps, named the risks, and checked the numbers. When you say something is done, people relax — because done, from you, means done right.",
+        traits: ["Superpower: accuracy other people can build on.", "Growth edge: shipping the good version before the perfect one.", "In AnyBot Hub: the buddy who plans, verifies, and keeps the roster honest."],
+        img: "images/visor-bot-celebrating.webp",
+        alt: "Visor Bot celebrating with arms raised"
+      },
+      "cloud-sprite": {
+        name: "Cloud Sprite",
+        tagline: "A dreamer with one foot in the future.",
+        blurb: "You live a little ahead of everyone else. Strange ideas, midnight angles, questions nobody else thought to ask — that is your home ground. Your dreaming is not drifting; it is how you reach the version of the future the rest of the team has not imagined yet.",
+        traits: ["Superpower: original ideas that change the direction of a project.", "Growth edge: landing the dream in a plan other people can follow.", "In AnyBot Hub: the buddy who imagines what the roster could become."],
+        img: "images/cloud-sprite-celebrating.webp",
+        alt: "Cloud Sprite celebrating with arms raised"
+      }
+    };
+    var ORDER = ["sprout-puff", "horned-sprite", "fuzzy-blob", "visor-bot", "cloud-sprite"];
+    var TOTAL = 7;
+    var form = document.getElementById("quiz");
+    var progressText = document.getElementById("progress-text");
+    var progressFill = document.getElementById("progress-fill");
+    var errorSummary = document.getElementById("error-summary");
+    var result = document.getElementById("result");
+    var resultStatus = document.getElementById("result-status");
+    var currentKey = null;
+
+    function answered() {
+      var picks = [];
+      for (var i = 1; i <= TOTAL; i++) {
+        var checked = form.querySelector('input[name="q' + i + '"]:checked');
+        picks.push(checked ? checked.value : null);
+      }
+      return picks;
+    }
+    function updateProgress() {
+      var count = answered().filter(Boolean).length;
+      progressText.textContent = count + " of " + TOTAL + " questions answered." +
+        (count === TOTAL ? " Ready when you are — reveal your Hub Buddy below." : "");
+      progressFill.style.width = (count / TOTAL * 100) + "%";
+    }
+    form.addEventListener("change", function () {
+      errorSummary.classList.remove("show");
+      updateProgress();
+    });
+
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+      var picks = answered();
+      var missing = [];
+      picks.forEach(function (pick, index) { if (!pick) missing.push(index + 1); });
+      if (missing.length) {
+        errorSummary.textContent = "Almost there — " + missing.length +
+          (missing.length === 1 ? " question still needs" : " questions still need") +
+          " an answer: question" + (missing.length === 1 ? " " : "s ") + missing.join(", ") + ".";
+        errorSummary.classList.add("show");
+        document.getElementById("q" + missing[0]).focus();
+        return;
+      }
+      // Scoring: one point per answer. Tie-break: the final question's buddy
+      // wins a tie it is part of; otherwise the tied buddy picked earliest wins.
+      var scores = {};
+      ORDER.forEach(function (key) { scores[key] = 0; });
+      picks.forEach(function (pick) { scores[pick] += 1; });
+      var best = Math.max.apply(null, ORDER.map(function (key) { return scores[key]; }));
+      var tied = ORDER.filter(function (key) { return scores[key] === best; });
+      var winner;
+      if (tied.length === 1) {
+        winner = tied[0];
+      } else if (tied.indexOf(picks[TOTAL - 1]) !== -1) {
+        winner = picks[TOTAL - 1];
+      } else {
+        winner = picks.filter(function (pick) { return tied.indexOf(pick) !== -1; })[0];
+      }
+      showResult(winner, scores);
+    });
+
+    function showResult(key, scores) {
+      currentKey = key;
+      var buddy = BUDDIES[key];
+      var img = document.getElementById("result-img");
+      img.src = buddy.img;
+      img.alt = buddy.alt;
+      document.getElementById("result-name").textContent = buddy.name;
+      document.getElementById("result-tagline").textContent = buddy.tagline;
+      document.getElementById("result-blurb").textContent = buddy.blurb;
+      var traits = document.getElementById("result-traits");
+      traits.innerHTML = "";
+      buddy.traits.forEach(function (trait) {
+        var li = document.createElement("li");
+        li.textContent = trait;
+        traits.appendChild(li);
+      });
+      document.getElementById("result-score").textContent = "Your score, in words: " +
+        ORDER.map(function (k) { return BUDDIES[k].name + " " + scores[k]; }).join(", ") +
+        " — out of " + TOTAL + " questions.";
+      resultStatus.textContent = "";
+      result.classList.add("show");
+      result.focus();
+    }
+
+    document.getElementById("retake").addEventListener("click", function () {
+      form.reset();
+      currentKey = null;
+      result.classList.remove("show");
+      updateProgress();
+      document.getElementById("q1").focus();
+    });
+
+    document.getElementById("copy-result").addEventListener("click", function () {
+      if (!currentKey) return;
+      var buddy = BUDDIES[currentKey];
+      var text = "I am " + buddy.name + " — " + buddy.tagline +
+        " Which Hub Buddy are you? https://pocketforgelabs.app/quiz/which-hub-buddy-are-you.html";
+      function done() { resultStatus.textContent = "Result text copied. Paste it wherever you like."; }
+      function failed() { resultStatus.textContent = "Copying did not work in this browser. Your result: " + text; }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, failed);
+      } else {
+        failed();
+      }
+    });
+
+    function wrapText(ctx, text, maxWidth) {
+      var words = text.split(" ");
+      var lines = [];
+      var line = "";
+      words.forEach(function (word) {
+        var test = line ? line + " " + word : word;
+        if (ctx.measureText(test).width > maxWidth && line) {
+          lines.push(line);
+          line = word;
+        } else {
+          line = test;
+        }
+      });
+      if (line) lines.push(line);
+      return lines;
+    }
+
+    document.getElementById("download-card").addEventListener("click", function () {
+      if (!currentKey) return;
+      var buddy = BUDDIES[currentKey];
+      resultStatus.textContent = "Building your result card…";
+      var image = new Image();
+      image.onload = function () {
+        var canvas = document.createElement("canvas");
+        canvas.width = 1080;
+        canvas.height = 1350;
+        var ctx = canvas.getContext("2d");
+        ctx.fillStyle = "#0f1115";
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+        ctx.strokeStyle = "#f59e0b";
+        ctx.lineWidth = 10;
+        ctx.strokeRect(28, 28, canvas.width - 56, canvas.height - 56);
+        ctx.textAlign = "center";
+        ctx.fillStyle = "#b6bcc7";
+        ctx.font = "700 40px -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif";
+        ctx.fillText("WHICH HUB BUDDY ARE YOU?", canvas.width / 2, 118);
+        ctx.drawImage(image, (canvas.width - 520) / 2, 150, 520, 520);
+        ctx.fillStyle = "#b6bcc7";
+        ctx.font = "600 36px -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif";
+        ctx.fillText("I AM", canvas.width / 2, 740);
+        ctx.fillStyle = "#ffffff";
+        ctx.font = "700 92px -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif";
+        ctx.fillText(buddy.name, canvas.width / 2, 840);
+        ctx.fillStyle = "#fbbf24";
+        ctx.font = "700 42px -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif";
+        var y = 920;
+        wrapText(ctx, buddy.tagline, 880).forEach(function (line) {
+          ctx.fillText(line, canvas.width / 2, y);
+          y += 56;
+        });
+        ctx.fillStyle = "#d8dce4";
+        ctx.font = "400 36px -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif";
+        y += 24;
+        wrapText(ctx, buddy.traits[0], 860).forEach(function (line) {
+          ctx.fillText(line, canvas.width / 2, y);
+          y += 50;
+        });
+        ctx.fillStyle = "#b6bcc7";
+        ctx.font = "600 34px -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif";
+        ctx.fillText("pocketforgelabs.app", canvas.width / 2, canvas.height - 84);
+        canvas.toBlob(function (blob) {
+          if (!blob) {
+            resultStatus.textContent = "The card could not be built in this browser.";
+            return;
+          }
+          var url = URL.createObjectURL(blob);
+          var link = document.createElement("a");
+          link.href = url;
+          link.download = "hub-buddy-" + currentKey + ".png";
+          document.body.appendChild(link);
+          link.click();
+          link.remove();
+          setTimeout(function () { URL.revokeObjectURL(url); }, 4000);
+          resultStatus.textContent = "Result card downloaded as hub-buddy-" + currentKey + ".png.";
+        }, "image/png");
+      };
+      image.onerror = function () {
+        resultStatus.textContent = "The buddy artwork could not be loaded, so the card was not built.";
+      };
+      image.src = buddy.img;
+    });
+
+    updateProgress();
+  </script>
+</body>
+</html>
