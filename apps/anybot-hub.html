@@ -10,13 +10,14 @@
   <meta property="og:url" content="https://pocketforgelabs.app/apps/anybot-hub.html" />
   <meta property="og:title" content="AnyBot Hub — Your Roster. Your AI. | iPhone &amp; Mac" />
   <meta property="og:description" content="Your roster. Your AI. A team of AI buddies with their own personalities, models, and memories — private on your iPhone and Mac. Coming soon." />
-  <meta property="og:image" content="https://pocketforgelabs.app/og-pocket-forge-labs.jpg" />
+  <meta property="og:image" content="https://pocketforgelabs.app/images/anybot-hub/construction-crew-og.jpg" />
+  <meta property="og:image:alt" content="The five Hub Buddies in construction gear building AnyBot Hub, with Visor Bot as foreman" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="AnyBot Hub — Your Roster. Your AI. | iPhone &amp; Mac" />
   <meta name="twitter:description" content="Your roster. Your AI. A team of AI buddies with their own personalities, models, and memories — private on your iPhone and Mac. Coming soon." />
-  <meta name="twitter:image" content="https://pocketforgelabs.app/og-pocket-forge-labs.jpg" />
+  <meta name="twitter:image" content="https://pocketforgelabs.app/images/anybot-hub/construction-crew-og.jpg" />
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"SoftwareApplication","name":"AnyBot Hub","operatingSystem":["iOS","macOS"],"applicationCategory":"UtilitiesApplication","description":"AnyBot Hub is coming soon for iPhone and Mac. Build a roster of AI buddies, each with its own personality, model, and memory. Chat together or one at a time, put them to work, and keep it all private on your devices. Bring your own API keys.","url":"https://pocketforgelabs.app/apps/anybot-hub.html","author":{"@type":"Organization","name":"Pocket Forge Labs","founder":{"@type":"Person","name":"Kevin Killian"}}}
   </script>
@@ -53,6 +54,14 @@
       .app-icon { width: 96px; height: 96px; border-radius: 22px; margin-top: 1rem; }
     .social-links { display: flex; gap: 1.25rem; flex-wrap: wrap; margin: 1rem 0; }
     .social-links a { color: var(--accent); }
+    .crew-hero { margin: 1.75rem 0 0.5rem; }
+    .crew-hero img { display: block; width: 100%; height: auto; border-radius: 16px; border: 1px solid var(--border); }
+    .crew-hero figcaption { color: var(--muted); font-size: 0.9rem; margin-top: 0.6rem; }
+    .crew-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(118px, 1fr)); gap: 0.9rem; margin: 1.25rem 0 1.5rem; padding: 0; list-style: none; }
+    .crew-grid li { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 0.9rem 0.6rem 0.75rem; text-align: center; }
+    .crew-grid img { display: block; width: 100%; height: 132px; object-fit: contain; margin: 0 auto 0.5rem; }
+    .crew-grid strong { display: block; color: #fff; font-size: 0.92rem; line-height: 1.3; }
+    .crew-grid span { color: var(--muted); font-size: 0.82rem; line-height: 1.35; }
   </style>
 </head>
 <body>
@@ -69,10 +78,17 @@
   <main class="container">
     <a class="back" href="/">&larr; Back to all apps</a>
     <p><img class="app-icon" src="/icons/anybot-hub.png" alt="AnyBot Hub buddies" width="96" height="96"></p>
-    <p><span class="badge">Coming Soon</span></p>
+    <p><span class="badge">Now Building &mdash; Coming Soon</span></p>
     <p class="platforms">iPhone &bull; Mac</p>
     <h1>AnyBot Hub</h1>
     <p class="lead">Your roster. Your AI. Build a team of AI buddies, chat with them together, and put them to work — private, on your devices.</p>
+    <figure class="crew-hero">
+      <picture>
+        <source media="(max-width: 640px)" srcset="/images/anybot-hub/construction-crew-portrait.jpg" />
+        <img src="/images/anybot-hub/construction-crew-wide.jpg" alt="All five Hub Buddies in hard hats and safety vests on a construction site building AnyBot Hub, with Visor Bot as foreman holding the plans" width="1600" height="900" fetchpriority="high" />
+      </picture>
+      <figcaption>The crew is on site. AnyBot Hub is being built right now &mdash; hard hats on, plans out, Visor Bot running the job.</figcaption>
+    </figure>
     <h2>The problem it solves</h2>
     <p>Most AI apps give you one assistant, one model, and a conversation that lives on somebody else's server. AnyBot Hub gives you a roster: different buddies for different jobs, each remembering its own history, all running from your iPhone and Mac with the API keys you choose.</p>
     <h2>What it does</h2>
@@ -84,7 +100,14 @@
       <li><strong>Bring your own API keys</strong> — no AnyBot account, no middleman; you choose the providers and models.</li>
     </ul>
     <h2>Meet the Hub Buddies</h2>
-    <p>Five buddies, five ways of working. Find yours, then take them home:</p>
+    <p>Five buddies, five ways of working &mdash; currently in their construction gear while the app goes up. Find yours, then take them home:</p>
+    <ul class="crew-grid">
+      <li><img src="/images/anybot-hub/sprout-puff-construction.webp" alt="Sprout Puff in a hard hat and safety vest holding a trowel" width="538" height="640" loading="lazy" /><strong>Sprout Puff</strong><span>Trowel in hand, laying the foundation</span></li>
+      <li><img src="/images/anybot-hub/horned-sprite-construction.webp" alt="Horned Sprite in a hard hat and safety vest holding a drill" width="478" height="640" loading="lazy" /><strong>Horned Sprite</strong><span>Drill ready, framing things up</span></li>
+      <li><img src="/images/anybot-hub/fuzzy-blob-construction.webp" alt="Fuzzy Blob in a hard hat and safety vest holding a wrench and waving" width="580" height="640" loading="lazy" /><strong>Fuzzy Blob</strong><span>Wrench out, tightening every bolt</span></li>
+      <li><img src="/images/anybot-hub/visor-bot-foreman-construction.webp" alt="Visor Bot wearing a white foreman hard hat and holding a clipboard with the plans" width="435" height="640" loading="lazy" /><strong>Visor Bot</strong><span>Foreman, clipboard and plans in hand</span></li>
+      <li><img src="/images/anybot-hub/cloud-sprite-construction.webp" alt="Cloud Sprite in a hard hat and safety vest holding rolled blueprints" width="586" height="640" loading="lazy" /><strong>Cloud Sprite</strong><span>Blueprints rolled, checking the design</span></li>
+    </ul>
     <ul class="feature-list">
       <li><a href="/quiz/which-hub-buddy-are-you.html"><strong>Which Hub Buddy are you?</strong></a> — seven questions, one match, and a result card to share.</li>
       <li><a href="/downloads/anybot-hub/hub-buddies-wallpapers.zip" download><strong>Hub Buddies wallpaper pack</strong></a> — all five buddies plus the whole group, sized for iPhone and Mac (ZIP, 17 MB).</li>
@@ -104,8 +127,8 @@
     </div>
 
     <div class="cta-box">
-      <h3>Coming soon</h3>
-      <p>AnyBot Hub is on its way to iPhone and Mac. Follow along for launch news — the buddies are almost ready to meet you.</p>
+      <h3>The crew is building</h3>
+      <p>AnyBot Hub is under construction for iPhone and Mac. Follow along for launch news &mdash; the buddies are hard at work and almost ready to meet you.</p>
       <p><a href="/guides/anybot-hub-getting-started.html">Read the AnyBot Hub getting started guide &rarr;</a></p>
       <p><a href="/privacy/anybot-hub.html">AnyBot Hub Privacy Policy</a></p>
     </div>
