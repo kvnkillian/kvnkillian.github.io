@@ -53,7 +53,7 @@
 <body>
 <header>
     <div class="container nav-bar">
-      <a class="brand" href="/"><img src="/icons/pocket-forge-labs.png" alt="" width="30" height="30" style="vertical-align:-8px;margin-right:9px;border-radius:7px" />Pocket Forge Labs</a>
+      <a class="brand" href="/">Kevin Killian</a>
       <nav class="nav-links" aria-label="Primary Navigation">
         <a href="/#apps">Apps</a>
         <a href="/#guides">Guides</a>
@@ -90,21 +90,25 @@
     </ul>
 
     <h2>When data leaves your device</h2>
-    <p>Data leaves your device only at your direction, to destinations you chose:</p>
+    <p>Data leaves your device only at your direction, to destinations you chose. <strong>Before the first send to a third-party provider or a server you configured, the app shows an explicit consent prompt</strong> explaining that your prompt, the chat history in the send window, attachments, and snippets from folders you granted go directly to that provider or server under its terms — and nothing is sent until you allow it. You can change that choice anytime in Settings &gt; About, "Send to third-party AI providers." Pip, Apple's on-device model, never leaves your device and does not need this permission.</p>
     <ul class="feature-list">
       <li><strong>The AI provider you selected.</strong> When you send a message, the prompt, the conversation context needed for the reply, and any files or tool results you approved for that request are sent directly from your device to that provider, under that provider's privacy policy and your agreement with them. The provider's policies govern how your prompts are handled, retained, and used, and how AI replies are generated. Provider usage costs are yours, under your account with that provider.</li>
-      <li><strong>Tools and services you add.</strong> If you enable web search with your own key, add an MCP server by URL, or point an agent at a custom OpenAI-compatible endpoint, requests go to those services under their policies. Nothing is added for you.</li>
+      <li><strong>Tools and services you add.</strong> If you enable web search with your own key, add an MCP server by URL (an AnyBot Hub Pro feature), or point an agent at a custom OpenAI-compatible endpoint, requests go to those services under their policies. Every MCP tool call asks for your approval before it runs, and no MCP server is connected or enabled by default. Nothing is added for you.</li>
       <li><strong>Your Mac, over your local network (optional).</strong> If you turn on the Mac bridge, your iPhone can pair with the AnyBot Hub Mac app over your local network using a pairing code and TLS, so chats can run on your Mac. The bridge is off unless you enable it, Local Network permission is requested only then, and you can revoke pairing at any time in Settings. Bridge traffic stays between your own devices on your network; it does not pass through us.</li>
     </ul>
 
     <h2>Folder and file access</h2>
     <p>Agents can work with files only in folders you explicitly grant access to, and file changes require your per-action approval (Allow/Deny) before they happen. The app does not scan or upload your files on its own. If you approve sending file contents to a provider as part of a request, that provider's policy governs what it receives.</p>
+    <p>Granted folders are indexed <strong>on your device only</strong> — the index is never synced or uploaded, and agents search it first and read only the slices they need. Basic snippet folder and thread indexing is free; AnyBot Hub Pro unlocks full-text folder and thread indexing. Files that look like secrets (such as .env files, keys, and credentials) are never indexed. You can re-index or delete the index anytime in Settings.</p>
 
     <h2>Routines</h2>
     <p>Routines are scheduled prompts you create. When a routine runs, it sends its prompt to the provider configured for that agent, exactly as if you had sent it yourself, and the result waits in your Needs-you inbox. Routine definitions are stored like your other agents and chats — on your device and, if sync is on, in your own iCloud. Background execution is opportunistic; exact-time running is not guaranteed.</p>
 
     <h2>Purchases</h2>
-    <p>AnyBot Plus is a one-time in-app purchase (no subscription). Apple processes the payment; we never see or store your payment details. Restore Purchases re-applies Plus to devices signed in to the same Apple Account.</p>
+    <p>AnyBot Hub Pro is a one-time in-app purchase (no subscription). Apple processes the payment; we never see or store your payment details. Restore Purchases re-applies Hub Pro to devices signed in to the same Apple Account.</p>
+
+    <h2>Reporting a reply</h2>
+    <p>Every assistant reply can be reported in the app. A report is saved only on your device and is never synced; nothing is sent to us unless you choose Email Report or Share and send it yourself. AI replies come from the provider and model you selected, under that provider's safety policies; Pip replies are governed by Apple's on-device model safeguards.</p>
 
     <h2>Deleting your data</h2>
     <ul class="feature-list">
@@ -131,7 +135,7 @@
   </main>
 <footer>
     <div class="container footer-inner">
-      <div>&copy; 2026 Pocket Forge Labs. Built with clean HTML &amp; hosted on GitHub Pages.</div>
+      <div>&copy; 2026 Kevin Killian. Built with clean HTML &amp; hosted on GitHub Pages.</div>
       <div class="footer-links">
         <a href="/apps/anybot-hub.html">AnyBot Hub</a>
         <a href="/apps/anybot-hub-privacy.html">Privacy</a>
