@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://pocketforgelabs.app/</loc><lastmod>2026-12-06</lastmod></url>
+<url><loc>https://pocketforgelabs.app/</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://pocketforgelabs.app/dm-guide.html</loc><lastmod>2026-11-15</lastmod></url>
 <url><loc>https://pocketforgelabs.app/player-guide.html</loc><lastmod>2026-11-15</lastmod></url>
 <url><loc>https://pocketforgelabs.app/creator-guide.html</loc><lastmod>2026-11-15</lastmod></url>
@@ -1055,7 +1055,7 @@
   </url>
   <url>
     <loc>https://pocketforgelabs.app/guides/anybot-hub-getting-started.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://pocketforgelabs.app/guides/anypost-hub-getting-started.html</loc>
@@ -1087,7 +1087,7 @@
   </url>
   <url>
     <loc>https://pocketforgelabs.app/apps/anybot-hub.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://pocketforgelabs.app/apps/anypost-hub.html</loc>

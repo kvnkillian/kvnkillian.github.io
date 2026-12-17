@@ -3,39 +3,66 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Getting Started with AnyBot Hub — Pocket Forge Labs</title>
-  <meta name="description" content="How AnyBot Hub works: build a roster of AI buddies, each with its own personality, model, and memory, chat together or one at a time, and keep it private on your devices." />
+  <title>Getting Started with AnyBot Hub: Local RAG, BYOK &amp; Mac Bridge — Pocket Forge Labs</title>
+  <meta name="description" content="Index local folders on-device, connect Ollama or OpenRouter via Keychain, use MCP and the Mac bridge, and cut API token costs with search-first RAG." />
   <link rel="canonical" href="https://pocketforgelabs.app/guides/anybot-hub-getting-started.html" />
   <meta property="og:type" content="article" />
   <meta property="og:url" content="https://pocketforgelabs.app/guides/anybot-hub-getting-started.html" />
-  <meta property="og:title" content="Getting Started with AnyBot Hub" />
-  <meta property="og:description" content="How AnyBot Hub works: build a roster of AI buddies, each with its own personality, model, and memory, chat together or one at a time, and keep it private on your devices." />
+  <meta property="og:title" content="Getting Started with AnyBot Hub: Local RAG, BYOK &amp; Mac Bridge" />
+  <meta property="og:description" content="Index local folders on-device, connect Ollama or OpenRouter via Keychain, use MCP and the Mac bridge, and cut API token costs with search-first RAG." />
   <meta property="og:image" content="https://pocketforgelabs.app/og-pocket-forge-labs.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Getting Started with AnyBot Hub" />
-  <meta name="twitter:description" content="How AnyBot Hub works: build a roster of AI buddies, each with its own personality, model, and memory, chat together or one at a time, and keep it private on your devices." />
+  <meta name="twitter:title" content="Getting Started with AnyBot Hub: Local RAG, BYOK &amp; Mac Bridge" />
+  <meta name="twitter:description" content="Index local folders on-device, connect Ollama or OpenRouter via Keychain, use MCP and the Mac bridge, and cut API token costs with search-first RAG." />
   <meta name="twitter:image" content="https://pocketforgelabs.app/og-pocket-forge-labs.jpg" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Getting Started with AnyBot Hub",
-  "description": "How AnyBot Hub works: build a roster of AI buddies, each with its own personality, model, and memory, chat together or one at a time, and keep it private on your devices.",
-  "author": {
-    "@type": "Person",
-    "name": "Kevin Killian"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Kevin Killian",
-    "url": "https://pocketforgelabs.app/"
-  },
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://pocketforgelabs.app/guides/anybot-hub-getting-started.html"
-  }
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Getting Started with AnyBot Hub: Local RAG, BYOK & Mac Bridge",
+      "description": "Index local folders on-device, connect Ollama or OpenRouter via Keychain, use MCP and the Mac bridge, and cut API token costs with search-first RAG.",
+      "author": {
+        "@type": "Person",
+        "name": "Kevin Killian"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Pocket Forge Labs",
+        "url": "https://pocketforgelabs.app/"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://pocketforgelabs.app/guides/anybot-hub-getting-started.html"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Pocket Forge Labs",
+          "item": "https://pocketforgelabs.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "AnyBot Hub",
+          "item": "https://pocketforgelabs.app/apps/anybot-hub.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Getting Started with AnyBot Hub",
+          "item": "https://pocketforgelabs.app/guides/anybot-hub-getting-started.html"
+        }
+      ]
+    }
+  ]
 }
   </script>
   <style>
@@ -93,19 +120,24 @@
         <p class="meta">AnyBot Hub Guide &bull; Coming Soon to iPhone &amp; Mac</p>
       </header>
       <p><strong>AnyBot Hub is coming soon to iPhone and Mac &mdash; it is not downloadable yet.</strong> This guide explains how it will work, based on the app&rsquo;s page on this site.</p>
+      <p>Your roster. Your AI. AnyBot Hub is a BYOK multi-agent AI client for iPhone and Mac: build custom agents, index local folders on-device, and let each agent search first and read only the context it needs.</p>
       <h2>The idea: a roster, not one assistant</h2>
-      <p>Most AI apps give you one assistant, one model, and a conversation that lives on somebody else&rsquo;s server. AnyBot Hub gives you a roster instead: a team of AI buddies, each with its own personality, model, and memory, so different buddies can handle different jobs and each remembers its own history.</p>
-      <h2>Chat together or one at a time</h2>
-      <p>Bring the whole team into one conversation when a question benefits from more than one perspective, or talk to a single buddy when it doesn&rsquo;t. Either way, the roster is yours &mdash; your buddies, your setup.</p>
-      <h2>Put them to work</h2>
-      <p>Buddies are not just for prompts. Give them routines and jobs, and let the roster work for you from your iPhone and Mac.</p>
-      <h2>Your keys, your devices</h2>
-      <p>AnyBot Hub runs with the API keys you choose &mdash; no AnyBot account and no middleman, so you pick the providers and models. Your roster and conversations stay private, on your devices.</p>
+      <p>Most AI apps give you one assistant, one model, and a conversation that lives on somebody else&rsquo;s server. AnyBot Hub gives you a roster instead: custom agents, each with its own character, provider, model, personality, and history. Bring the whole team into one thread with @mentions, ask for a second opinion, hand a conversation to another agent, or compare models side by side.</p>
+      <h2>How to index local folders on-device</h2>
+      <p>Grant AnyBot Hub access to a folder and it builds the index locally on your iPhone or Mac &mdash; no uploads and no AnyBot server. Basic snippet folder indexing is free; Hub Pro adds full-text folder and thread indexing for deeper recall across large folders. Secret-looking files are excluded automatically, and you can re-index or delete an index at any time.</p>
+      <h2>Cut API token costs with search-first RAG</h2>
+      <p>Pasting whole documents into a chat, or letting an agent wander through file after file, burns tokens before it reaches an answer. AnyBot Hub flips the order: agents query the local RAG index first, then read only the narrow slices that matter. Evidence under every reply shows the sources, tool calls, and token cost. In one measured task, the search-first loop brought the cost from $0.13 to $0.01; savings vary by model, folder, and job. You can <a href="/tools/anybot-api-cost-calculator.html">compare OpenAI, Anthropic, Gemini, and Grok API costs vs. subscriptions</a> with the free calculator.</p>
+      <h2>Connect Ollama or OpenRouter via Keychain</h2>
+      <p>Bring your own key (BYOK) for OpenAI, Anthropic, Google Gemini, xAI, Meta, Groq, OpenRouter, Ollama, LM Studio, or another OpenAI-compatible endpoint. Keys live only in your device Keychain, are never synced, and are sent strictly to the provider you choose. No key handy? Pip runs with Apple&rsquo;s on-device Foundation Models on supported devices, and basic snippet indexing is free.</p>
+      <h2>Use MCP tools and the Mac bridge</h2>
+      <p>Hub Pro adds MCP servers so agents can use custom tools, with human approval on every call. Pro also adds the Mac bridge: pair your iPhone with AnyBot Hub on your Mac over an encrypted local TLS connection and start a run from your phone that executes on your own computer, against the folders and index already there. Your Mac must be awake with AnyBot Hub open.</p>
+      <h2>Free, with Pro paid once</h2>
+      <p>AnyBot Hub is free to start, with unlimited agents and threads and up to 2 active agents per thread. Hub Pro is a planned $39.99 one-time unlock &mdash; never a subscription &mdash; adding the Mac bridge, full-text indexing, unlimited active agents per thread, routines, approved MCP tools, shared memory collections, and daily and monthly token caps. The app is not downloadable yet, and the Pro price change has not yet been applied in App Store Connect.</p>
       <aside class="cta-box">
         <h3>About AnyBot Hub</h3>
-        <p>AnyBot Hub is on its way to iPhone and Mac. Follow along on its page for launch news.</p>
+        <p>See the AnyBot Hub page for local RAG, BYOK providers, Ollama and LM Studio, MCP, the Mac bridge, pricing, and honest limits.</p>
         <div class="actions">
-          <a class="btn" href="/apps/anybot-hub.html">About AnyBot Hub</a>
+          <a class="btn" href="/apps/anybot-hub.html">AnyBot Hub: Local RAG, BYOK &amp; Mac Bridge</a>
           <a class="btn-secondary" href="/privacy/anybot-hub.html">Privacy Policy</a>
         </div>
       </aside>
