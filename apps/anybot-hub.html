@@ -4,22 +4,22 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AnyBot Hub — Your Roster. Your AI. | iPhone &amp; Mac</title>
-  <meta name="description" content="AnyBot Hub is coming soon for iPhone and Mac. Build a roster of AI buddies, each with its own personality, model, and memory. Chat together or one at a time, put them to work, and keep it all private on your devices. Bring your own API keys." />
+  <meta name="description" content="AnyBot Hub is coming soon for iPhone and Mac. Index your folders on-device, let agents search first and read only the slices they need, and cut wasted API tokens. Bring your own keys; your roster, your AI." />
   <link rel="canonical" href="https://pocketforgelabs.app/apps/anybot-hub.html" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://pocketforgelabs.app/apps/anybot-hub.html" />
   <meta property="og:title" content="AnyBot Hub — Your Roster. Your AI. | iPhone &amp; Mac" />
-  <meta property="og:description" content="Your roster. Your AI. A team of AI buddies with their own personalities, models, and memories — private on your iPhone and Mac. Coming soon." />
+  <meta property="og:description" content="Your roster. Your AI. On-device folder indexing and search-first agents help you spend tokens on answers, not whole documents. Coming soon for iPhone and Mac." />
   <meta property="og:image" content="https://pocketforgelabs.app/images/anybot-hub/construction-crew-og.jpg" />
   <meta property="og:image:alt" content="The five Hub Buddies in construction gear building AnyBot Hub, with Visor Bot as foreman" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="AnyBot Hub — Your Roster. Your AI. | iPhone &amp; Mac" />
-  <meta name="twitter:description" content="Your roster. Your AI. A team of AI buddies with their own personalities, models, and memories — private on your iPhone and Mac. Coming soon." />
+  <meta name="twitter:description" content="Your roster. Your AI. On-device folder indexing and search-first agents help you spend tokens on answers, not whole documents. Coming soon for iPhone and Mac." />
   <meta name="twitter:image" content="https://pocketforgelabs.app/images/anybot-hub/construction-crew-og.jpg" />
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"SoftwareApplication","name":"AnyBot Hub","operatingSystem":["iOS","macOS"],"applicationCategory":"UtilitiesApplication","description":"AnyBot Hub is coming soon for iPhone and Mac. Build a roster of AI buddies, each with its own personality, model, and memory. Chat together or one at a time, put them to work, and keep it all private on your devices. Bring your own API keys.","url":"https://pocketforgelabs.app/apps/anybot-hub.html","author":{"@type":"Organization","name":"Pocket Forge Labs","founder":{"@type":"Person","name":"Kevin Killian"}}}
+  {"@context":"https://schema.org","@type":"SoftwareApplication","name":"AnyBot Hub","operatingSystem":["iOS","macOS"],"applicationCategory":"UtilitiesApplication","description":"AnyBot Hub is coming soon for iPhone and Mac. Index your folders on-device, let agents search first and read only the slices they need, and cut wasted API tokens. Bring your own keys; your roster, your AI.","url":"https://pocketforgelabs.app/apps/anybot-hub.html","author":{"@type":"Organization","name":"Pocket Forge Labs","founder":{"@type":"Person","name":"Kevin Killian"}}}
   </script>
   <style>
     :root { --bg: #0f1115; --fg: #f3f4f6; --muted: #9ca3af; --accent: #f59e0b; --card: #181b22; --border: #2a2f3a; }
@@ -62,6 +62,24 @@
     .crew-grid img { display: block; width: 100%; height: 132px; object-fit: contain; margin: 0 auto 0.5rem; }
     .crew-grid strong { display: block; color: #fff; font-size: 0.92rem; line-height: 1.3; }
     .crew-grid span { color: var(--muted); font-size: 0.82rem; line-height: 1.35; }
+    .eyebrow { color: var(--accent); font-size: 0.82rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; margin: 1rem 0 0.25rem; }
+    .section-nav { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1.25rem 0 2rem; }
+    .section-nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0.55rem 0.85rem; border: 1px solid var(--border); border-radius: 999px; background: var(--card); color: var(--muted); text-decoration: none; font-size: 0.9rem; font-weight: 600; }
+    .section-nav a:hover, .section-nav a:focus-visible { color: var(--fg); border-color: var(--accent); outline: none; }
+    section[id] { scroll-margin-top: 88px; }
+    .stat-callout { background: var(--card); border: 1px solid var(--border); border-left: 4px solid var(--accent); border-radius: 12px; padding: 1.25rem; margin: 1.5rem 0; }
+    .stat-callout .stat { display: block; color: #fff; font-size: clamp(1.8rem, 6vw, 2.6rem); font-weight: 800; line-height: 1.1; letter-spacing: -0.03em; }
+    .stat-callout p { margin: 0.5rem 0 0; }
+    .pricing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 1rem; margin: 1.25rem 0; }
+    .price-card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 1.25rem; }
+    .price-card.pro { border-color: var(--accent); }
+    .price-card h3 { margin: 0; color: #fff; font-size: 0.85rem; letter-spacing: 0.08em; text-transform: uppercase; }
+    .price { color: #fff; font-size: 2rem; font-weight: 800; line-height: 1.15; margin: 0.5rem 0 0.15rem; }
+    .price-note { color: var(--muted); margin: 0 0 1rem; font-size: 0.92rem; }
+    details { background: var(--card); border: 1px solid var(--border); border-radius: 12px; margin: 0.75rem 0; }
+    summary { cursor: pointer; min-height: 44px; padding: 0.9rem 1rem; color: #fff; font-weight: 700; }
+    summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    details p { margin: 0; padding: 0 1rem 1rem; }
   </style>
 </head>
 <body>
@@ -79,9 +97,9 @@
     <a class="back" href="/">&larr; Back to all apps</a>
     <p><img class="app-icon" src="/icons/anybot-hub.png" alt="AnyBot Hub buddies" width="96" height="96"></p>
     <p><span class="badge">Now Building &mdash; Coming Soon</span></p>
-    <p class="platforms">iPhone &bull; Mac</p>
+    <p class="eyebrow">iPhone &amp; Mac &middot; Local-first &middot; Zero subscription</p>
     <h1>AnyBot Hub</h1>
-    <p class="lead">Your roster. Your AI. Build a team of AI buddies, chat with them together, and put them to work — private, on your devices.</p>
+    <p class="lead">Your roster. Your AI. Index your folders on-device, start runs from your iPhone on your own Mac, and let agents read only the context they need — so more of your token budget goes to answers.</p>
     <figure class="crew-hero">
       <picture>
         <source media="(max-width: 640px)" srcset="/images/anybot-hub/construction-crew-portrait.jpg" />
@@ -89,16 +107,110 @@
       </picture>
       <figcaption>The crew is on site. AnyBot Hub is being built right now &mdash; hard hats on, plans out, Visor Bot running the job.</figcaption>
     </figure>
-    <h2>The problem it solves</h2>
-    <p>Most AI apps give you one assistant, one model, and a conversation that lives on somebody else's server. AnyBot Hub gives you a roster: different buddies for different jobs, each remembering its own history, all running from your iPhone and Mac with the API keys you choose.</p>
-    <h2>What it does</h2>
+    <p><strong>Free to start.</strong> Pro is a planned $39.99 one-time unlock — no subscription.</p>
+    <nav class="section-nav" aria-label="AnyBot Hub sections">
+      <a href="#indexing">Indexing</a>
+      <a href="#mac-bridge">Mac Bridge</a>
+      <a href="#roster">Roster</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ &amp; Limits</a>
+    </nav>
+    <div class="stat-callout">
+      <span class="stat">$0.13 &rarr; $0.01</span>
+      <p><strong>One measured task with the search-first loop.</strong> Your savings will vary by model, folder, and job; the point is that the agent starts with evidence instead of bulk.</p>
+    </div>
+    <section id="indexing" aria-labelledby="indexing-heading">
+    <h2 id="indexing-heading">Stop paying to reread whole folders</h2>
+    <p>Pasting documents into a chat, or letting an agent wander through file after file, burns tokens before it reaches an answer. AnyBot Hub flips the order: build a private index on your device, search that index first, then read only the narrow slices that matter.</p>
     <ul class="feature-list">
-      <li><strong>A roster of AI buddies</strong> — each with its own personality, model, and memory.</li>
-      <li><strong>Chat together or one at a time</strong> — bring the whole team into one conversation, or talk to a single buddy.</li>
-      <li><strong>Put them to work</strong> — give buddies routines and jobs, not just prompts.</li>
-      <li><strong>Private and on your devices</strong> — your roster and conversations stay with you.</li>
-      <li><strong>Bring your own API keys</strong> — no AnyBot account, no middleman; you choose the providers and models.</li>
+      <li><strong>On-device folder indexing</strong> — grant access to a folder and AnyBot indexes it locally. No uploads and no AnyBot server.</li>
+      <li><strong>Search first, read narrow</strong> — agents find the relevant passages before opening files, instead of stuffing whole documents into context.</li>
+      <li><strong>Evidence under every reply</strong> — inspect the sources, tool calls, and token cost so you can see what the answer actually used.</li>
+      <li><strong>Efficiency controls</strong> — terse replies, tool budgets, work-loop limits, and optional token caps help stop runaway exploration.</li>
+      <li><strong>Private by design</strong> — secret-looking files are excluded automatically, and you can re-index or delete an index at any time.</li>
     </ul>
+    </section>
+
+    <section id="mac-bridge" aria-labelledby="mac-bridge-heading">
+    <h2 id="mac-bridge-heading">Your Mac, from your phone</h2>
+    <p>With Pro, pair your iPhone with AnyBot Hub on your Mac over an encrypted local TLS connection and start a run from your phone that executes on your own computer, against the folders and index already there. The Mac bridge and full-text indexing are built to work together: local context, targeted retrieval, and no AnyBot middleman.</p>
+    </section>
+
+    <section id="roster" aria-labelledby="roster-heading">
+    <h2 id="roster-heading">A roster, not one generic assistant</h2>
+    <ul class="feature-list">
+      <li><strong>Custom agents</strong> — each with its own character, provider, model, personality, and history.</li>
+      <li><strong>Chat together or one at a time</strong> — use @mentions, second opinions, handoffs, and side-by-side model comparison.</li>
+      <li><strong>Bring your own API keys</strong> — OpenAI, Anthropic, Gemini, xAI, Meta, Groq, OpenRouter, Ollama, LM Studio, or another OpenAI-compatible endpoint. Keys stay in your device Keychain.</li>
+      <li><strong>Start free</strong> — Pip runs with Apple's on-device model, and basic snippet folder indexing is free.</li>
+      <li><strong>Hub Buddies included</strong> — outfits, quiz, wallpapers, buddy cards, voices, and a 61-sticker Messages pack.</li>
+    </ul>
+
+    </section>
+
+    <section id="pricing" aria-labelledby="pricing-heading">
+    <h2 id="pricing-heading">Free, with Pro paid once</h2>
+    <p>No AnyBot account. No recurring seat fees. Start free and unlock Pro once when you want full-text recall, the Mac bridge, and deeper cost controls.</p>
+    <div class="pricing-grid">
+      <article class="price-card">
+        <h3>Free</h3>
+        <p class="price">$0</p>
+        <p class="price-note">Free to start &middot; No key required</p>
+        <ul class="feature-list">
+          <li>Unlimited agents and unlimited threads</li>
+          <li>Up to 2 active agents per thread</li>
+          <li>Pip on Apple&rsquo;s on-device Foundation Models</li>
+          <li>Basic snippet folder indexing</li>
+          <li>iCloud sync of agents and chats</li>
+          <li>Needs-you inbox for approvals and finished results</li>
+          <li>Full Hub Buddies pack, including 61 Messages stickers</li>
+        </ul>
+      </article>
+      <article class="price-card pro">
+        <h3>Hub Pro</h3>
+        <p class="price">$39.99</p>
+        <p class="price-note">Planned one-time unlock &middot; Never a subscription</p>
+        <ul class="feature-list">
+          <li>Mac bridge for iPhone-triggered runs on your Mac</li>
+          <li>Full-text folder and thread indexing</li>
+          <li>Unlimited active agents per thread</li>
+          <li>Routines</li>
+          <li>MCP tools with human approval on every call</li>
+          <li>Shared memory collections</li>
+          <li>Daily and monthly token caps</li>
+        </ul>
+      </article>
+    </div>
+    </section>
+
+    <section id="faq" aria-labelledby="faq-heading">
+    <h2 id="faq-heading">Honest limits &amp; FAQ</h2>
+    <details>
+      <summary>Is AnyBot Hub available to download yet?</summary>
+      <p>Not yet. AnyBot Hub is coming soon to iPhone and Mac; this page will link to the App Store when it is live.</p>
+    </details>
+    <details>
+      <summary>Where do my API keys and folder indexes live?</summary>
+      <p>API keys stay in your device Keychain and are sent only to the provider you choose. Folder indexes are built and kept on your device; you can re-index or delete an index at any time. There is no AnyBot account and no AnyBot server.</p>
+    </details>
+    <details>
+      <summary>What does Pip require?</summary>
+      <p>Pip uses Apple&rsquo;s on-device Foundation Models and requires a device and operating system that support Apple Intelligence.</p>
+    </details>
+    <details>
+      <summary>What does the Mac bridge require?</summary>
+      <p>Your Mac must be awake with AnyBot Hub open, and your iPhone must be paired with it. Runs execute on your Mac against the folders and index already there.</p>
+    </details>
+    <details>
+      <summary>Are routines exact-time automation?</summary>
+      <p>No. Routines run opportunistically in the background, so exact-time execution is not guaranteed. Force-quitting the app pauses them until the next launch.</p>
+    </details>
+    <details>
+      <summary>Who charges me for model usage?</summary>
+      <p>Your chosen provider does, under your agreement with that provider. AnyBot Hub&rsquo;s indexing and efficiency controls are designed to reduce wasted tokens, but savings vary by model, folder, and job.</p>
+    </details>
+    </section>
+
     <h2>Meet the Hub Buddies</h2>
     <p>Five buddies, five ways of working &mdash; currently in their construction gear while the app goes up. Find yours, then take them home:</p>
     <ul class="crew-grid">
@@ -130,7 +242,7 @@
       <h3>The crew is building</h3>
       <p>AnyBot Hub is under construction for iPhone and Mac. Follow along for launch news &mdash; the buddies are hard at work and almost ready to meet you.</p>
       <p><a href="/guides/anybot-hub-getting-started.html">Read the AnyBot Hub getting started guide &rarr;</a></p>
-      <p><a href="/privacy/anybot-hub.html">AnyBot Hub Privacy Policy</a></p>
+      <p><a href="/privacy/anybot-hub.html">AnyBot Hub Privacy Policy</a> &middot; <a href="/apps/anybot-hub-support.html">Support</a></p>
     </div>
   </main>
 <footer>
