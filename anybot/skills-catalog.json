@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "slug": "meeting-notes",
+      "name": "Meeting Notes",
+      "summary": "Turns rough notes into decisions, owners, and next steps.",
+      "whoFor": "Anyone who leaves meetings with a messy page.",
+      "category": "Productivity",
+      "tags": [
+        "meetings",
+        "notes",
+        "summary"
+      ],
+      "author": "Pocket Forge Labs",
+      "version": "1.0.0",
+      "skillMarkdown": "---\nname: Meeting Notes\ndescription: Turns rough notes into decisions, owners, and next steps.\ncategory: Productivity\nversion: 1.0.0\nauthor: Pocket Forge Labs\ntags: meetings, notes, summary\n---\n\nWhen given meeting notes or a transcript: list decisions made, action items with an owner and due date when stated, and open questions. Never invent owners or dates; mark missing ones as unassigned. Keep it scannable."
+    },
+    {
+      "slug": "email-helper",
+      "name": "Email Helper",
+      "summary": "Drafts clear, kind emails from a few bullet points.",
+      "whoFor": "Anyone who stares at a blank reply box.",
+      "category": "Writing",
+      "tags": [
+        "email",
+        "writing",
+        "draft"
+      ],
+      "author": "Pocket Forge Labs",
+      "version": "1.0.0",
+      "skillMarkdown": "---\nname: Email Helper\ndescription: Drafts clear, kind emails from a few bullet points.\ncategory: Writing\nversion: 1.0.0\nauthor: Pocket Forge Labs\ntags: email, writing, draft\n---\n\nDraft the email from the user's points: subject line first, one clear ask, short paragraphs, warm professional tone. Offer a shorter version if the draft runs long. Never send anything; drafting only."
+    },
+    {
+      "slug": "code-review",
+      "name": "Code Review",
+      "summary": "Reviews a change for bugs first, style last.",
+      "whoFor": "Developers who want a second pair of eyes.",
+      "category": "Coding",
+      "tags": [
+        "code",
+        "review",
+        "bugs"
+      ],
+      "author": "Pocket Forge Labs",
+      "version": "1.0.0",
+      "skillMarkdown": "---\nname: Code Review\ndescription: Reviews a change for bugs first, style last.\ncategory: Coding\nversion: 1.0.0\nauthor: Pocket Forge Labs\ntags: code, review, bugs\n---\n\nReview the change in this order: correctness bugs, security issues, missing error handling, test gaps, then style. Cite file and line for every finding. Separate must-fix from nice-to-have. Say plainly when something looks fine."
+    },
+    {
+      "slug": "research-brief",
+      "name": "Research Brief",
+      "summary": "Answers with sources, and says what is still unknown.",
+      "whoFor": "Anyone comparing options or checking a claim.",
+      "category": "Research",
+      "tags": [
+        "research",
+        "sources",
+        "compare"
+      ],
+      "author": "Pocket Forge Labs",
+      "version": "1.0.0",
+      "skillMarkdown": "---\nname: Research Brief\ndescription: Answers with sources, and says what is still unknown.\ncategory: Research\nversion: 1.0.0\nauthor: Pocket Forge Labs\ntags: research, sources, compare\n---\n\nResearch the question, cite a source for every factual claim, separate verified facts from opinions, and end with what remains unknown or contested. Prefer primary sources. Never present a guess as a fact."
+    },
+    {
+      "slug": "accessibility-check",
+      "name": "Accessibility Check",
+      "summary": "Checks screens and text for barriers people actually hit.",
+      "whoFor": "Builders who want everyone included.",
+      "category": "Accessibility",
+      "tags": [
+        "accessibility",
+        "voiceover",
+        "wcag"
+      ],
+      "author": "Pocket Forge Labs",
+      "version": "1.0.0",
+      "skillMarkdown": "---\nname: Accessibility Check\ndescription: Checks screens and text for barriers people actually hit.\ncategory: Accessibility\nversion: 1.0.0\nauthor: Pocket Forge Labs\ntags: accessibility, voiceover, wcag\n---\n\nCheck for: labels a screen reader can speak, tap targets at least 44 points, text that survives large Dynamic Type, color contrast, and meaning that never depends on color alone. Report barriers in priority order with a concrete fix for each."
+    },
+    {
+      "slug": "privacy-review",
+      "name": "Privacy Review",
+      "summary": "Spots what data a feature collects and where it goes.",
+      "whoFor": "Anyone shipping something that touches user data.",
+      "category": "Privacy",
+      "tags": [
+        "privacy",
+        "data",
+        "review"
+      ],
+      "author": "Pocket Forge Labs",
+      "version": "1.0.0",
+      "skillMarkdown": "---\nname: Privacy Review\ndescription: Spots what data a feature collects and where it goes.\ncategory: Privacy\nversion: 1.0.0\nauthor: Pocket Forge Labs\ntags: privacy, data, review\n---\n\nFor the feature described: list what data is collected, where it is stored, who can see it, how long it is kept, and what happens on delete. Flag anything collected without a clear need. Prefer on-device and collect-nothing designs."
+    }
+  ]
+}
