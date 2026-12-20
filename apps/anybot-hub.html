@@ -123,7 +123,7 @@
     <h2 id="indexing-heading">Stop paying to reread whole folders</h2>
     <p>Pasting documents into a chat, or letting an agent wander through file after file, burns tokens before it reaches an answer. AnyBot Hub flips the order: build a private local RAG index on your device, search that index first, then read only the narrow slices that matter.</p>
     <ul class="feature-list">
-      <li><strong>On-device folder indexing</strong> — grant access to a folder and AnyBot indexes it locally. No uploads and no AnyBot server.</li>
+      <li><strong>On-device folder indexing</strong> — grant access to a folder and AnyBot builds and stores the index on your device; it never syncs and there is no AnyBot server. When a cloud model answers, only the relevant retrieved excerpts are sent to the provider you chose. Pip and local models keep that context local.</li>
       <li><strong>Search first, read narrow</strong> — agents find the relevant passages before opening files, instead of stuffing whole documents into context.</li>
       <li><strong>Evidence under every reply</strong> — inspect the sources, tool calls, and token cost so you can see what the answer actually used.</li>
       <li><strong>Efficiency controls</strong> — terse replies, tool budgets, work-loop limits, and optional token caps help stop runaway exploration.</li>
@@ -190,7 +190,7 @@
     </details>
     <details>
       <summary>Where do my API keys and folder indexes live?</summary>
-      <p>API keys stay in your device Keychain and are sent only to the provider you choose. Folder indexes are built and kept on your device; you can re-index or delete an index at any time. There is no AnyBot account and no AnyBot server.</p>
+      <p>API keys stay in your device Keychain and are sent only to the provider you choose. Folder indexes are built and stored on your device and never sync; you can re-index or delete an index at any time. When a cloud model answers, only the relevant retrieved excerpts are sent to the provider you chose; Pip and local models keep that context local. There is no AnyBot account and no AnyBot server.</p>
     </details>
     <details>
       <summary>What does Pip require?</summary>
