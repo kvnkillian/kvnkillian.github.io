@@ -1023,7 +1023,7 @@
 <url><loc>https://pocketforgelabs.app/reference/spells/wish.html</loc><lastmod>2026-11-15</lastmod></url>
 <url><loc>https://pocketforgelabs.app/reference/spells/word-of-recall.html</loc><lastmod>2026-11-15</lastmod></url>
 <url><loc>https://pocketforgelabs.app/reference/spells/zone-of-truth.html</loc><lastmod>2026-11-15</lastmod></url>
- <url><loc>https://pocketforgelabs.app/table-notes.html</loc><lastmod>2026-12-02</lastmod></url>
+ <url><loc>https://pocketforgelabs.app/table-notes.html</loc><lastmod>2026-12-22</lastmod></url>
  <url><loc>https://pocketforgelabs.app/initiative-tracking.html</loc><lastmod>2026-12-02</lastmod></url>
   <url>
     <loc>https://pocketforgelabs.app/apps/anykey-remote.html</loc>
@@ -1132,5 +1132,9 @@
   <url>
     <loc>https://pocketforgelabs.app/multi-agent-operation.html</loc>
     <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://pocketforgelabs.app/session-recaps-players-remember.html</loc>
+    <lastmod>2026-12-22</lastmod>
   </url>
 </urlset>
