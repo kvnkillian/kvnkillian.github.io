@@ -114,7 +114,8 @@
     .quick-banner { background: #181b22; border: 2px solid var(--purple); border-radius: 10px; padding: 0.7rem 1rem; margin-top: 1.5rem; display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; flex-wrap: wrap; font-size: 0.9rem; }
     .quick-banner span { color: var(--muted); }
     .quick-banner strong { color: var(--ink); }
-    .quick-banner a { color: var(--purple); font-weight: 600; text-decoration: none; }
+    .quick-banner a { color: var(--purple); font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; padding: 0 0.25rem; }
+    .quick-banner a:focus-visible { outline: 3px solid var(--purple); outline-offset: 2px; border-radius: 4px; }
     .quick-banner a:hover { text-decoration: underline; }
     .hero { padding: 3.25rem 0 2.5rem; text-align: center; }
     .hero h1 { font-size: clamp(2rem, 4.5vw, 2.85rem); line-height: 1.15; letter-spacing: -0.025em; margin: 0 0 1rem; color: var(--purple-dark); }
@@ -176,10 +177,14 @@
 
   <main class="container">
 
-    <!-- Quick-redirect banner for visitors arriving from legacy Fold&Roll links -->
-    <div class="quick-banner">
-      <span>Looking for <strong>Fold&amp;Roll</strong> (5e DM Screen &amp; Battle Maps)?</span>
-      <a href="https://apps.apple.com/us/app/fold-roll/id6822885522" rel="noopener">Download on the App Store &rarr;</a>
+    <!-- Featured app banner: AnyBot Hub launch -->
+    <div class="quick-banner" role="region" aria-label="Featured app: AnyBot Hub, now live">
+      <span><strong>AnyBot Hub is now live</strong> for iPhone + Mac. Your roster. Your AI. Free to download — Pro is $29.99 once, no subscription.</span>
+      <span>
+        <a href="https://apps.apple.com/us/app/anybot-hub/id6845149691" rel="noopener">Download on the App Store &rarr;</a>
+        &nbsp;&middot;&nbsp;
+        <a href="/apps/anybot-hub.html">Learn more</a>
+      </span>
     </div>
 
     <!-- Hero -->
@@ -205,6 +210,35 @@
       </div>
 
       <div class="grid">
+        <!-- AnyBot Hub -->
+        <article class="card">
+          <div>
+            <div class="card-top">
+              <span class="platforms">iPhone &bull; Mac</span>
+              <span class="badge badge-live">On the App Store</span>
+            </div>
+            <img class="card-banner" src="/images/anybot-hub/construction-crew-card.jpg" alt="The five Hub Buddies in hard hats and safety vests building AnyBot Hub on a construction site, with Visor Bot as foreman" width="900" height="506" loading="lazy">
+            <div class="card-title-row">
+              <img class="card-icon" src="/icons/anybot-hub.png" alt="AnyBot Hub buddies" width="64" height="64">
+              <h3>AnyBot Hub</h3>
+            </div>
+            <p>
+              Your roster. Your AI. A BYOK multi-agent AI client with on-device folder indexing and local RAG: agents search first, read only the slices they need, and spend fewer API tokens getting answers from your own files.
+            </p>
+            <ul class="feature-list">
+              <li>Private on-device folder indexing and local RAG with search-first retrieval</li>
+              <li>Evidence and token cost shown under every reply</li>
+              <li>Mac bridge, BYOK providers including Ollama and LM Studio, MCP tools, and a roster of custom agents</li>
+            </ul>
+          </div>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://apps.apple.com/us/app/anybot-hub/id6845149691" rel="noopener">App Store</a>
+            <a class="btn btn-secondary" href="/apps/anybot-hub.html">AnyBot Hub: Local RAG &amp; BYOK</a>
+            <a class="btn btn-secondary" href="https://www.facebook.com/profile.php?id=61597080167699" rel="noopener">Facebook</a>
+            <a class="btn btn-secondary" href="https://www.instagram.com/anybot_hub" rel="noopener">Instagram</a>
+            <a class="btn btn-secondary" href="https://www.threads.com/@anybot_hub" rel="noopener">Threads</a>
+          </div>
+        </article>
         <!-- AnyKey Remote -->
         <article class="card">
           <div>
@@ -284,35 +318,6 @@
             <a class="btn btn-primary" href="https://apps.apple.com/us/app/cubby-baby-supply-tracker/id6825976780" rel="noopener">App Store</a>
             <a class="btn btn-secondary" href="/apps/cubby.html">Details</a>
             <a class="btn btn-secondary" href="/privacy/cubby.html">Privacy</a>
-          </div>
-        </article>
-        <!-- AnyBot Hub -->
-        <article class="card">
-          <div>
-            <div class="card-top">
-              <span class="platforms">iPhone &bull; Mac</span>
-              <span class="badge badge-live">On the App Store</span>
-            </div>
-            <img class="card-banner" src="/images/anybot-hub/construction-crew-card.jpg" alt="The five Hub Buddies in hard hats and safety vests building AnyBot Hub on a construction site, with Visor Bot as foreman" width="900" height="506" loading="lazy">
-            <div class="card-title-row">
-              <img class="card-icon" src="/icons/anybot-hub.png" alt="AnyBot Hub buddies" width="64" height="64">
-              <h3>AnyBot Hub</h3>
-            </div>
-            <p>
-              Your roster. Your AI. A BYOK multi-agent AI client with on-device folder indexing and local RAG: agents search first, read only the slices they need, and spend fewer API tokens getting answers from your own files.
-            </p>
-            <ul class="feature-list">
-              <li>Private on-device folder indexing and local RAG with search-first retrieval</li>
-              <li>Evidence and token cost shown under every reply</li>
-              <li>Mac bridge, BYOK providers including Ollama and LM Studio, MCP tools, and a roster of custom agents</li>
-            </ul>
-          </div>
-          <div class="card-actions">
-            <a class="btn btn-primary" href="https://apps.apple.com/us/app/anybot-hub/id6845149691" rel="noopener">App Store</a>
-            <a class="btn btn-secondary" href="/apps/anybot-hub.html">AnyBot Hub: Local RAG &amp; BYOK</a>
-            <a class="btn btn-secondary" href="https://www.facebook.com/profile.php?id=61597080167699" rel="noopener">Facebook</a>
-            <a class="btn btn-secondary" href="https://www.instagram.com/anybot_hub" rel="noopener">Instagram</a>
-            <a class="btn btn-secondary" href="https://www.threads.com/@anybot_hub" rel="noopener">Threads</a>
           </div>
         </article>
       </div>
